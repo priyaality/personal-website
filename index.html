@@ -72,6 +72,24 @@
         display: none !important;
       }
     </style>
+    <style data-about-split>
+      /* The about text column's padding was added on top of an equal flex share,
+         so that side rendered 120px wider than the photo. Lock both sides to half
+         on the row layout, and let the label wrap inside the column. */
+      @media (min-width: 1200px) {
+        .framer-PNKZe .framer-fnrzk3 > .framer-1aqxdoa,
+        .framer-PNKZe .framer-fnrzk3 > .framer-1ox7773 {
+          flex: 1 1 0;
+          width: 50%;
+          min-width: 0;
+          max-width: 50%;
+        }
+        .framer-PNKZe .framer-fnrzk3 .framer-bp5q5y {
+          width: 100%;
+          max-width: 100%;
+        }
+      }
+    </style>
     <style data-framer-breakpoint-css>
       @media (min-width: 1440px) {
         .hidden-72rtr7 {
