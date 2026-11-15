@@ -5,10 +5,13 @@
     <meta charset="utf-8" />
 
     <meta name="viewport" content="width=device-width" />
+    <script data-about-link>(function(){function isHome(){var p=location.pathname;return p==="/"||p==="/index.html"}window.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href$="#about"]');if(!a||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopImmediatePropagation();var el=document.getElementById("about");if(isHome()&&el){el.scrollIntoView({behavior:"smooth",block:"start"})}else{location.href="/#about"}},true);if(location.hash==="#about"&&isHome()){var j=function(){var el=document.getElementById("about");el&&el.scrollIntoView({block:"start"})};window.addEventListener("load",function(){j();setTimeout(j,300)})}})();</script>
     <script type="importmap">
       {
         "imports": {
-          "https://framerusercontent.com/sites/1xTcFl1ufvHJwqC8sNwxjP/LrtiEz1Unx4uO4MlOP5bSNp3qmiUELfz8ODL0MYKPNI.KxGS3UuP.mjs": "/js/home.mjs"
+          "https://framerusercontent.com/sites/1xTcFl1ufvHJwqC8sNwxjP/LrtiEz1Unx4uO4MlOP5bSNp3qmiUELfz8ODL0MYKPNI.KxGS3UuP.mjs": "/js/home.mjs",
+          "https://framerusercontent.com/sites/1xTcFl1ufvHJwqC8sNwxjP/QOTAtConT.BATB6pUg.mjs": "/js/QOTAtConT.mjs",
+          "https://framerusercontent.com/sites/1xTcFl1ufvHJwqC8sNwxjP/shared-lib.DHBedcRe.mjs": "/js/shared-lib.mjs"
         }
       }
     </script>
@@ -65,6 +68,12 @@
       href="https://fonts.gstatic.com/s/instrumentserif/v4/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjjH7M.woff2"
     />
     <meta name="robots" content="max-image-preview:large" />
+    <style data-about-anchor>
+      /* Keep the About section clear of the sticky navbar when jumping to /#about. */
+      #about {
+        scroll-margin-top: 80px;
+      }
+    </style>
     <style data-hidden-sections>
       /* Hide "off the clock" section — title (framer-nn31pp-container) + cards (framer-58kemr-container). */
       .framer-nn31pp-container,
@@ -4684,7 +4693,7 @@
                 width: 100%;
               "
             >
-              <div class="framer-sin173" data-framer-name="nav-item">
+              <div class="framer-sin173" data-framer-name="nav-item"><a class="framer-priya-home" href="/" style="display:flex;text-decoration:none;cursor:pointer">
                 <div
                   class="framer-1c3rhju"
                   data-framer-name="home"
@@ -4716,10 +4725,8 @@
                       );
                     "
                     class="framer-text"
-                  >
-                    priya
-                  </p>
-                </div>
+                  >priya</p>
+                </div></a>
               </div>
               <div class="framer-lqcfew-container">
                 <a
@@ -4759,9 +4766,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      home
-                    </p>
+                    >home</p>
                   </div></a
                 >
               </div>
@@ -4819,9 +4824,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      work
-                    </p>
+                    >work</p>
                   </div></a
                 >
               </div>
@@ -4847,7 +4850,7 @@
                 <a
                   class="framer-pnuUS framer-1ctnu1j framer-v-1ctnu1j framer-2ccntg"
                   data-framer-name="Default"
-                  href="./notes"
+                  href="/#about"
                   ><div
                     class="framer-1dg77pc"
                     data-framer-name="home"
@@ -4879,9 +4882,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      notes
-                    </p>
+                    >about</p>
                   </div></a
                 >
               </div>
@@ -4902,7 +4903,7 @@
                 width: 100%;
               "
             >
-              <div class="framer-sin173" data-framer-name="nav-item">
+              <div class="framer-sin173" data-framer-name="nav-item"><a class="framer-priya-home" href="/" style="display:flex;text-decoration:none;cursor:pointer">
                 <div
                   class="framer-1c3rhju"
                   data-framer-name="home"
@@ -4934,10 +4935,8 @@
                       );
                     "
                     class="framer-text"
-                  >
-                    priya
-                  </p>
-                </div>
+                  >priya</p>
+                </div></a>
               </div>
               <div class="framer-lqcfew-container">
                 <a
@@ -4977,9 +4976,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      home
-                    </p>
+                    >home</p>
                   </div></a
                 >
               </div>
@@ -5037,9 +5034,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      work
-                    </p>
+                    >work</p>
                   </div></a
                 >
               </div>
@@ -5065,7 +5060,7 @@
                 <a
                   class="framer-pnuUS framer-1ctnu1j framer-v-1ctnu1j framer-2ccntg"
                   data-framer-name="Default"
-                  href="./notes"
+                  href="/#about"
                   ><div
                     class="framer-1dg77pc"
                     data-framer-name="home"
@@ -5097,9 +5092,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      notes
-                    </p>
+                    >about</p>
                   </div></a
                 >
               </div>
@@ -5120,7 +5113,7 @@
                 width: 100%;
               "
             >
-              <div class="framer-sin173" data-framer-name="nav-item">
+              <div class="framer-sin173" data-framer-name="nav-item"><a class="framer-priya-home" href="/" style="display:flex;text-decoration:none;cursor:pointer">
                 <div
                   class="framer-1c3rhju"
                   data-framer-name="home"
@@ -5152,10 +5145,8 @@
                       );
                     "
                     class="framer-text"
-                  >
-                    priya
-                  </p>
-                </div>
+                  >priya</p>
+                </div></a>
               </div>
               <div class="framer-lqcfew-container">
                 <a
@@ -5195,9 +5186,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      home
-                    </p>
+                    >home</p>
                   </div></a
                 >
               </div>
@@ -5255,9 +5244,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      work
-                    </p>
+                    >work</p>
                   </div></a
                 >
               </div>
@@ -5283,7 +5270,7 @@
                 <a
                   class="framer-pnuUS framer-1ctnu1j framer-v-1ctnu1j framer-2ccntg"
                   data-framer-name="Default"
-                  href="./notes"
+                  href="/#about"
                   ><div
                     class="framer-1dg77pc"
                     data-framer-name="home"
@@ -5315,9 +5302,7 @@
                         );
                       "
                       class="framer-text"
-                    >
-                      notes
-                    </p>
+                    >about</p>
                   </div></a
                 >
               </div>
@@ -5351,17 +5336,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Turning ideas into experiences,
-                  <span
-                    style="
-                      --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                      --framer-font-style: italic;
-                    "
-                    class="framer-text"
-                    >one pixel at a time.</span
-                  >
-                </p>
+                >Turning ideas into experiences, <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >one pixel at a time.</span ></p>
               </div>
             </div>
             <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -5389,17 +5364,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Turning ideas into experiences,
-                  <span
-                    style="
-                      --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                      --framer-font-style: italic;
-                    "
-                    class="framer-text"
-                    >one pixel at a time.</span
-                  >
-                </p>
+                >Turning ideas into experiences, <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >one pixel at a time.</span ></p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -5427,9 +5392,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Turning ideas into experiences,
-                </p>
+                >Turning ideas into experiences,</p>
                 <p
                   style="
                     --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
@@ -5442,9 +5405,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  one pixel at a time.
-                </p>
+                >one pixel at a time.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -5472,9 +5433,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Turning ideas into experiences,
-                </p>
+                >Turning ideas into experiences,</p>
                 <p
                   style="
                     --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
@@ -5487,9 +5446,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  one pixel at a time.
-                </p>
+                >one pixel at a time.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -5517,9 +5474,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Turning ideas into experiences,
-                </p>
+                >Turning ideas into experiences,</p>
                 <p
                   style="
                     --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
@@ -5532,9 +5487,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  one pixel at a time.
-                </p>
+                >one pixel at a time.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu">
@@ -5563,33 +5516,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I’m a digital product designer that believes in crafting
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw;
-                      --framer-font-weight: 600;
-                    "
-                    class="framer-text"
-                    >intentional, beautiful, &amp; efficient</span
-                  >
-                  products. Currently working at
-                  <a
-                    class="framer-text framer-styles-preset-1y0zue5"
-                    data-styles-preset="e3dSbjWez"
-                    href="https://www.atomicwork.com"
-                    target="_blank"
-                    rel="noopener"
-                    ><span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw;
-                        --framer-font-weight: 600;
-                      "
-                      class="framer-text"
-                      >Atomicwork</span
-                    ></a
-                  >.
-                </p>
+                >I’m a digital product designer that believes in crafting <span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw; --framer-font-weight: 600; " class="framer-text" >intentional, beautiful, &amp; efficient</span > products. Currently working at <a class="framer-text framer-styles-preset-1y0zue5" data-styles-preset="e3dSbjWez" href="https://www.atomicwork.com" target="_blank" rel="noopener" ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw; --framer-font-weight: 600; " class="framer-text" >Atomicwork</span ></a >.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -5617,33 +5544,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I’m a digital product designer that believes in crafting
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw;
-                      --framer-font-weight: 600;
-                    "
-                    class="framer-text"
-                    >intentional, beautiful, &amp; efficient</span
-                  >
-                  products. Currently working at
-                  <a
-                    class="framer-text framer-styles-preset-1y0zue5"
-                    data-styles-preset="e3dSbjWez"
-                    href="https://www.atomicwork.com"
-                    target="_blank"
-                    rel="noopener"
-                    ><span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw;
-                        --framer-font-weight: 600;
-                      "
-                      class="framer-text"
-                      >Atomicwork</span
-                    ></a
-                  >.
-                </p>
+                >I’m a digital product designer that believes in crafting <span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw; --framer-font-weight: 600; " class="framer-text" >intentional, beautiful, &amp; efficient</span > products. Currently working at <a class="framer-text framer-styles-preset-1y0zue5" data-styles-preset="e3dSbjWez" href="https://www.atomicwork.com" target="_blank" rel="noopener" ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw; --framer-font-weight: 600; " class="framer-text" >Atomicwork</span ></a >.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -5671,33 +5572,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I’m a digital product designer that believes in crafting
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw;
-                      --framer-font-weight: 600;
-                    "
-                    class="framer-text"
-                    >intentional, beautiful, &amp; efficient</span
-                  >
-                  products. Currently working at
-                  <a
-                    class="framer-text framer-styles-preset-1y0zue5"
-                    data-styles-preset="e3dSbjWez"
-                    href="https://www.atomicwork.com"
-                    target="_blank"
-                    rel="noopener"
-                    ><span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw;
-                        --framer-font-weight: 600;
-                      "
-                      class="framer-text"
-                      >Atomicwork</span
-                    ></a
-                  >.
-                </p>
+                >I’m a digital product designer that believes in crafting <span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw; --framer-font-weight: 600; " class="framer-text" >intentional, beautiful, &amp; efficient</span > products. Currently working at <a class="framer-text framer-styles-preset-1y0zue5" data-styles-preset="e3dSbjWez" href="https://www.atomicwork.com" target="_blank" rel="noopener" ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNjAw; --framer-font-weight: 600; " class="framer-text" >Atomicwork</span ></a >.</p>
               </div>
             </div>
           </div>
@@ -5739,20 +5614,7 @@
                       --framer-text-alignment: center;
                     "
                     class="framer-text"
-                  >
-                    <span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                        --framer-font-family: 'Plus Jakarta Sans';
-                        --framer-font-size: 16px;
-                        --framer-font-weight: 700;
-                        --framer-letter-spacing: -0.02em;
-                        --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1));
-                      "
-                      class="framer-text"
-                      >Work with me!</span
-                    >
-                  </p>
+                  ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-letter-spacing: -0.02em; --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1)); " class="framer-text" >Work with me!</span ></p>
                 </div>
                 <div
                   data-framer-component-type="SVG"
@@ -5882,20 +5744,7 @@
                       --framer-text-alignment: center;
                     "
                     class="framer-text"
-                  >
-                    <span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                        --framer-font-family: 'Plus Jakarta Sans';
-                        --framer-font-size: 16px;
-                        --framer-font-weight: 700;
-                        --framer-letter-spacing: -0.02em;
-                        --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1));
-                      "
-                      class="framer-text"
-                      >Work with me!</span
-                    >
-                  </p>
+                  ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-letter-spacing: -0.02em; --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1)); " class="framer-text" >Work with me!</span ></p>
                 </div>
                 <div
                   data-framer-component-type="SVG"
@@ -6025,20 +5874,7 @@
                       --framer-text-alignment: center;
                     "
                     class="framer-text"
-                  >
-                    <span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                        --framer-font-family: 'Plus Jakarta Sans';
-                        --framer-font-size: 16px;
-                        --framer-font-weight: 700;
-                        --framer-letter-spacing: -0.02em;
-                        --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1));
-                      "
-                      class="framer-text"
-                      >Work with me!</span
-                    >
-                  </p>
+                  ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-letter-spacing: -0.02em; --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1)); " class="framer-text" >Work with me!</span ></p>
                 </div>
                 <div
                   data-framer-component-type="SVG"
@@ -6168,20 +6004,7 @@
                       --framer-text-alignment: center;
                     "
                     class="framer-text"
-                  >
-                    <span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                        --framer-font-family: 'Plus Jakarta Sans';
-                        --framer-font-size: 16px;
-                        --framer-font-weight: 700;
-                        --framer-letter-spacing: -0.02em;
-                        --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1));
-                      "
-                      class="framer-text"
-                      >Work with me!</span
-                    >
-                  </p>
+                  ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-letter-spacing: -0.02em; --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1)); " class="framer-text" >Work with me!</span ></p>
                 </div>
                 <div
                   data-framer-component-type="SVG"
@@ -6311,20 +6134,7 @@
                       --framer-text-alignment: center;
                     "
                     class="framer-text"
-                  >
-                    <span
-                      style="
-                        --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                        --framer-font-family: 'Plus Jakarta Sans';
-                        --framer-font-size: 16px;
-                        --framer-font-weight: 700;
-                        --framer-letter-spacing: -0.02em;
-                        --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1));
-                      "
-                      class="framer-text"
-                      >Work with me!</span
-                    >
-                  </p>
+                  ><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-letter-spacing: -0.02em; --framer-text-color: var(--extracted-1w3ko1f, rgba(255, 243, 224, 1)); " class="framer-text" >Work with me!</span ></p>
                 </div>
                 <div
                   data-framer-component-type="SVG"
@@ -6439,23 +6249,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >SELECTED COMPANY WORK</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >SELECTED COMPANY WORK</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -6489,9 +6283,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  what I've created on the clock with amazing teams.
-                </p>
+                >what I've created on the clock with amazing teams.</p>
               </div>
             </div>
           </div>
@@ -6518,23 +6310,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >SELECTED COMPANY WORK</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >SELECTED COMPANY WORK</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -6568,9 +6344,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  what I've created on the clock with amazing teams.
-                </p>
+                >what I've created on the clock with amazing teams.</p>
               </div>
             </div>
           </div>
@@ -6597,23 +6371,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >SELECTED COMPANY WORK</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >SELECTED COMPANY WORK</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -6647,9 +6405,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  what I've created on the clock with amazing teams.
-                </p>
+                >what I've created on the clock with amazing teams.</p>
               </div>
             </div>
           </div>
@@ -6676,23 +6432,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >SELECTED COMPANY WORK</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >SELECTED COMPANY WORK</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -6726,9 +6466,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  what I've created on the clock with amazing teams.
-                </p>
+                >what I've created on the clock with amazing teams.</p>
               </div>
             </div>
           </div>
@@ -6755,23 +6493,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >SELECTED COMPANY WORK</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >SELECTED COMPANY WORK</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -6805,9 +6527,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  what I've created on the clock with amazing teams.
-                </p>
+                >what I've created on the clock with amazing teams.</p>
               </div>
             </div>
           </div>
@@ -6865,9 +6585,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        August 2021
-                      </p>
+                      >August 2021</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -6917,9 +6635,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        April 2023
-                      </p>
+                      >April 2023</p>
                     </div>
                   </div>
                   <div
@@ -6947,9 +6663,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Nextleap Showcase
-                    </p>
+                    >Nextleap Showcase</p>
                   </div>
                 </div>
                 <div class="framer-16gzr07" data-framer-name="image">
@@ -7034,9 +6748,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        September 2023
-                      </p>
+                      >September 2023</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -7087,9 +6799,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        May 2025
-                      </p>
+                      >May 2025</p>
                     </div>
                   </div>
                   <div
@@ -7117,9 +6827,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Glance Showcase
-                    </p>
+                    >Glance Showcase</p>
                   </div>
                 </div>
                 <div class="framer-1ksewop" data-framer-name="image">
@@ -7213,9 +6921,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        August 2021
-                      </p>
+                      >August 2021</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -7265,9 +6971,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        April 2023
-                      </p>
+                      >April 2023</p>
                     </div>
                   </div>
                   <div
@@ -7295,9 +6999,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Nextleap Showcase
-                    </p>
+                    >Nextleap Showcase</p>
                   </div>
                 </div>
                 <div class="framer-16gzr07" data-framer-name="image">
@@ -7379,9 +7081,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        September 2023
-                      </p>
+                      >September 2023</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -7432,9 +7132,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        May 2025
-                      </p>
+                      >May 2025</p>
                     </div>
                   </div>
                   <div
@@ -7462,9 +7160,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Glance Showcase
-                    </p>
+                    >Glance Showcase</p>
                   </div>
                 </div>
                 <div class="framer-1ksewop" data-framer-name="image">
@@ -7561,9 +7257,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        August 2021
-                      </p>
+                      >August 2021</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -7613,9 +7307,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        April 2023
-                      </p>
+                      >April 2023</p>
                     </div>
                   </div>
                   <div
@@ -7643,9 +7335,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Nextleap Showcase
-                    </p>
+                    >Nextleap Showcase</p>
                   </div>
                 </div>
                 <div class="framer-16gzr07" data-framer-name="image">
@@ -7730,9 +7420,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        September 2023
-                      </p>
+                      >September 2023</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -7783,9 +7471,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        May 2025
-                      </p>
+                      >May 2025</p>
                     </div>
                   </div>
                   <div
@@ -7813,9 +7499,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Glance Showcase
-                    </p>
+                    >Glance Showcase</p>
                   </div>
                 </div>
                 <div class="framer-1ksewop" data-framer-name="image">
@@ -7912,9 +7596,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        August 2021
-                      </p>
+                      >August 2021</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -7964,9 +7646,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        April 2023
-                      </p>
+                      >April 2023</p>
                     </div>
                   </div>
                   <div
@@ -7994,9 +7674,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Nextleap Showcase
-                    </p>
+                    >Nextleap Showcase</p>
                   </div>
                 </div>
                 <div class="framer-16gzr07" data-framer-name="image">
@@ -8081,9 +7759,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        September 2023
-                      </p>
+                      >September 2023</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -8134,9 +7810,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        May 2025
-                      </p>
+                      >May 2025</p>
                     </div>
                   </div>
                   <div
@@ -8164,9 +7838,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Glance Showcase
-                    </p>
+                    >Glance Showcase</p>
                   </div>
                 </div>
                 <div class="framer-1ksewop" data-framer-name="image">
@@ -8263,9 +7935,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        August 2021
-                      </p>
+                      >August 2021</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -8315,9 +7985,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        April 2023
-                      </p>
+                      >April 2023</p>
                     </div>
                   </div>
                   <div
@@ -8345,9 +8013,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Nextleap Showcase
-                    </p>
+                    >Nextleap Showcase</p>
                   </div>
                 </div>
                 <div class="framer-16gzr07" data-framer-name="image">
@@ -8432,9 +8098,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        September 2023
-                      </p>
+                      >September 2023</p>
                     </div>
                     <div
                       data-framer-component-type="SVG"
@@ -8485,9 +8149,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        May 2025
-                      </p>
+                      >May 2025</p>
                     </div>
                   </div>
                   <div
@@ -8515,9 +8177,7 @@
                         --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                       "
                       class="framer-text"
-                    >
-                      Glance Showcase
-                    </p>
+                    >Glance Showcase</p>
                   </div>
                 </div>
                 <div class="framer-1ksewop" data-framer-name="image">
@@ -8583,23 +8243,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >off the clock</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >off the clock</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -8633,9 +8277,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  the things I’m building when no one's watching.
-                </p>
+                >the things I’m building when no one's watching.</p>
               </div>
             </div>
           </div>
@@ -8662,23 +8304,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >off the clock</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >off the clock</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -8712,9 +8338,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  the things I’m building when no one's watching.
-                </p>
+                >the things I’m building when no one's watching.</p>
               </div>
             </div>
           </div>
@@ -8741,23 +8365,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >off the clock</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >off the clock</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -8791,9 +8399,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  the things I’m building when no one's watching.
-                </p>
+                >the things I’m building when no one's watching.</p>
               </div>
             </div>
           </div>
@@ -8820,23 +8426,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >off the clock</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >off the clock</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -8870,9 +8460,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  the things I’m building when no one's watching.
-                </p>
+                >the things I’m building when no one's watching.</p>
               </div>
             </div>
           </div>
@@ -8899,23 +8487,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >off the clock</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >off the clock</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -8949,9 +8521,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  the things I’m building when no one's watching.
-                </p>
+                >the things I’m building when no one's watching.</p>
               </div>
             </div>
           </div>
@@ -9073,9 +8643,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          November 2024
-                        </p>
+                        >November 2024</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -9125,9 +8693,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Personal Project
-                        </p>
+                        >Personal Project</p>
                       </div>
                     </div>
                     <div
@@ -9155,10 +8721,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        SuperDivide - A blazingly fast way to create, manage &amp; settle shared
-                        expenses without any hassle.
-                      </p>
+                      >SuperDivide - A blazingly fast way to create, manage &amp; settle shared expenses without any hassle.</p>
                     </div>
                     <div
                       class="framer-y15lrf"
@@ -9192,9 +8755,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        Currently in development, releasing soon.
-                      </p>
+                      >Currently in development, releasing soon.</p>
                     </div>
                     <a
                       class="framer-1xbbkwa framer-2ec18u"
@@ -9229,9 +8790,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Check it out
-                        </p>
+                        >Check it out</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -9377,9 +8936,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          November 2024
-                        </p>
+                        >November 2024</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -9429,9 +8986,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Personal Project
-                        </p>
+                        >Personal Project</p>
                       </div>
                     </div>
                     <div
@@ -9459,10 +9014,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        SuperDivide - A blazingly fast way to create, manage &amp; settle shared
-                        expenses without any hassle.
-                      </p>
+                      >SuperDivide - A blazingly fast way to create, manage &amp; settle shared expenses without any hassle.</p>
                     </div>
                     <div
                       class="framer-y15lrf"
@@ -9496,9 +9048,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        Currently in development, releasing soon.
-                      </p>
+                      >Currently in development, releasing soon.</p>
                     </div>
                     <a
                       class="framer-1xbbkwa framer-2ec18u"
@@ -9533,9 +9083,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Check it out
-                        </p>
+                        >Check it out</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -9682,9 +9230,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          November 2024
-                        </p>
+                        >November 2024</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -9734,9 +9280,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Personal Project
-                        </p>
+                        >Personal Project</p>
                       </div>
                     </div>
                     <div
@@ -9764,10 +9308,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        SuperDivide - A blazingly fast way to create, manage &amp; settle shared
-                        expenses without any hassle.
-                      </p>
+                      >SuperDivide - A blazingly fast way to create, manage &amp; settle shared expenses without any hassle.</p>
                     </div>
                     <div
                       class="framer-y15lrf"
@@ -9801,9 +9342,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        Currently in development, releasing soon.
-                      </p>
+                      >Currently in development, releasing soon.</p>
                     </div>
                     <a
                       class="framer-1xbbkwa framer-2ec18u"
@@ -9838,9 +9377,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Check it out
-                        </p>
+                        >Check it out</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -9991,9 +9528,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          November 2024
-                        </p>
+                        >November 2024</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -10043,9 +9578,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Personal Project
-                        </p>
+                        >Personal Project</p>
                       </div>
                     </div>
                     <div
@@ -10073,10 +9606,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        SuperDivide - A blazingly fast way to create, manage &amp; settle shared
-                        expenses without any hassle.
-                      </p>
+                      >SuperDivide - A blazingly fast way to create, manage &amp; settle shared expenses without any hassle.</p>
                     </div>
                     <div
                       class="framer-y15lrf"
@@ -10110,9 +9640,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        Currently in development, releasing soon.
-                      </p>
+                      >Currently in development, releasing soon.</p>
                     </div>
                     <a
                       class="framer-1xbbkwa framer-2ec18u"
@@ -10147,9 +9675,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Check it out
-                        </p>
+                        >Check it out</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -10295,9 +9821,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          November 2024
-                        </p>
+                        >November 2024</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -10347,9 +9871,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Personal Project
-                        </p>
+                        >Personal Project</p>
                       </div>
                     </div>
                     <div
@@ -10377,10 +9899,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        SuperDivide - A blazingly fast way to create, manage &amp; settle shared
-                        expenses without any hassle.
-                      </p>
+                      >SuperDivide - A blazingly fast way to create, manage &amp; settle shared expenses without any hassle.</p>
                     </div>
                     <div
                       class="framer-y15lrf"
@@ -10414,9 +9933,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        Currently in development, releasing soon.
-                      </p>
+                      >Currently in development, releasing soon.</p>
                     </div>
                     <a
                       class="framer-1xbbkwa framer-2ec18u"
@@ -10451,9 +9968,7 @@
                             --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                           "
                           class="framer-text"
-                        >
-                          Check it out
-                        </p>
+                        >Check it out</p>
                       </div>
                       <div
                         data-framer-component-type="SVG"
@@ -10504,23 +10019,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >visual experiments</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >visual experiments</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -10554,9 +10053,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  because there's more to work than just 'work'
-                </p>
+                >because there's more to work than just 'work'</p>
               </div>
             </div>
           </div>
@@ -10583,23 +10080,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >visual experiments</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >visual experiments</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -10633,9 +10114,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  because there's more to work than just 'work'
-                </p>
+                >because there's more to work than just 'work'</p>
               </div>
             </div>
           </div>
@@ -10662,23 +10141,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >visual experiments</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >visual experiments</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -10712,9 +10175,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  because there's more to work than just 'work'
-                </p>
+                >because there's more to work than just 'work'</p>
               </div>
             </div>
           </div>
@@ -10741,23 +10202,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >visual experiments</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >visual experiments</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -10791,9 +10236,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  because there's more to work than just 'work'
-                </p>
+                >because there's more to work than just 'work'</p>
               </div>
             </div>
           </div>
@@ -10820,23 +10263,7 @@
                 "
                 data-framer-component-type="RichTextContainer"
               >
-                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text">
-                  <span
-                    style="
-                      --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw;
-                      --framer-font-family: 'Plus Jakarta Sans';
-                      --framer-font-size: 16px;
-                      --framer-font-weight: 700;
-                      --framer-text-color: var(
-                        --extracted-1w3ko1f,
-                        rgba(0, 38, 229, 0.699999988079071)
-                      );
-                      --framer-text-transform: uppercase;
-                    "
-                    class="framer-text"
-                    >visual experiments</span
-                  >
-                </p>
+                <p style="--framer-font-size: 16px; --framer-line-height: 100%" class="framer-text"><span style=" --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNzAw; --framer-font-family: 'Plus Jakarta Sans'; --framer-font-size: 16px; --framer-font-weight: 700; --framer-text-color: var( --extracted-1w3ko1f, rgba(0, 38, 229, 0.699999988079071) ); --framer-text-transform: uppercase; " class="framer-text" >visual experiments</span ></p>
               </div>
               <div
                 class="framer-11zbyq9"
@@ -10870,9 +10297,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  because there's more to work than just 'work'
-                </p>
+                >because there's more to work than just 'work'</p>
               </div>
             </div>
           </div>
@@ -12297,9 +11722,7 @@
                 --framer-text-transform: uppercase;
               "
               class="framer-text"
-            >
-              collaboration credit
-            </p>
+            >collaboration credit</p>
           </div>
           <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
             <div
@@ -12326,9 +11749,7 @@
                   --framer-text-color: rgb(0, 38, 229);
                 "
                 class="framer-text"
-              >
-                because you shouldn't just take my word for it.
-              </p>
+              >because you shouldn't just take my word for it.</p>
             </div>
           </div>
           <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -12356,9 +11777,7 @@
                   --framer-text-color: rgb(0, 38, 229);
                 "
                 class="framer-text"
-              >
-                because you shouldn't just take my word for it.
-              </p>
+              >because you shouldn't just take my word for it.</p>
             </div>
           </div>
           <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -12386,9 +11805,7 @@
                   --framer-text-color: rgb(0, 38, 229);
                 "
                 class="framer-text"
-              >
-                because you shouldn't just take my word for it.
-              </p>
+              >because you shouldn't just take my word for it.</p>
             </div>
           </div>
           <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -12416,9 +11833,7 @@
                   --framer-text-color: rgb(0, 38, 229);
                 "
                 class="framer-text"
-              >
-                because you shouldn't just take my word for it.
-              </p>
+              >because you shouldn't just take my word for it.</p>
             </div>
           </div>
         </div>
@@ -12449,15 +11864,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Working with Priya on the BasedCon website was a smooth and productive experience.
-                  She quickly understood our vision — making event info easily accessible while
-                  staying true to our existing branding. She delivered clean, intuitive designs with
-                  fast turnarounds and added thoughtful touches, like a dedicated page for past
-                  speakers that aligned with our event’s theme of anonymity. Priya was receptive to
-                  feedback, shared her design decisions clearly, and made collaboration easy. The
-                  final site came together really well, and we were happy with the result.
-                </p>
+                >Working with Priya on the BasedCon website was a smooth and productive experience. She quickly understood our vision — making event info easily accessible while staying true to our existing branding. She delivered clean, intuitive designs with fast turnarounds and added thoughtful touches, like a dedicated page for past speakers that aligned with our event’s theme of anonymity. Priya was receptive to feedback, shared her design decisions clearly, and made collaboration easy. The final site came together really well, and we were happy with the result.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -12484,15 +11891,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Working with Priya on the BasedCon website was a smooth and productive experience.
-                  She quickly understood our vision — making event info easily accessible while
-                  staying true to our existing branding. She delivered clean, intuitive designs with
-                  fast turnarounds and added thoughtful touches, like a dedicated page for past
-                  speakers that aligned with our event’s theme of anonymity. Priya was receptive to
-                  feedback, shared her design decisions clearly, and made collaboration easy. The
-                  final site came together really well, and we were happy with the result.
-                </p>
+                >Working with Priya on the BasedCon website was a smooth and productive experience. She quickly understood our vision — making event info easily accessible while staying true to our existing branding. She delivered clean, intuitive designs with fast turnarounds and added thoughtful touches, like a dedicated page for past speakers that aligned with our event’s theme of anonymity. Priya was receptive to feedback, shared her design decisions clearly, and made collaboration easy. The final site came together really well, and we were happy with the result.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -12519,15 +11918,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Working with Priya on the BasedCon website was a smooth and productive experience.
-                  She quickly understood our vision — making event info easily accessible while
-                  staying true to our existing branding. She delivered clean, intuitive designs with
-                  fast turnarounds and added thoughtful touches, like a dedicated page for past
-                  speakers that aligned with our event’s theme of anonymity. Priya was receptive to
-                  feedback, shared her design decisions clearly, and made collaboration easy. The
-                  final site came together really well, and we were happy with the result.
-                </p>
+                >Working with Priya on the BasedCon website was a smooth and productive experience. She quickly understood our vision — making event info easily accessible while staying true to our existing branding. She delivered clean, intuitive designs with fast turnarounds and added thoughtful touches, like a dedicated page for past speakers that aligned with our event’s theme of anonymity. Priya was receptive to feedback, shared her design decisions clearly, and made collaboration easy. The final site came together really well, and we were happy with the result.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -12555,15 +11946,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Working with Priya on the BasedCon website was a smooth and productive experience.
-                  She quickly understood our vision — making event info easily accessible while
-                  staying true to our existing branding. She delivered clean, intuitive designs with
-                  fast turnarounds and added thoughtful touches, like a dedicated page for past
-                  speakers that aligned with our event’s theme of anonymity. Priya was receptive to
-                  feedback, shared her design decisions clearly, and made collaboration easy. The
-                  final site came together really well, and we were happy with the result.
-                </p>
+                >Working with Priya on the BasedCon website was a smooth and productive experience. She quickly understood our vision — making event info easily accessible while staying true to our existing branding. She delivered clean, intuitive designs with fast turnarounds and added thoughtful touches, like a dedicated page for past speakers that aligned with our event’s theme of anonymity. Priya was receptive to feedback, shared her design decisions clearly, and made collaboration easy. The final site came together really well, and we were happy with the result.</p>
               </div>
             </div>
             <div class="framer-1glt6ml" data-framer-name="contact-card">
@@ -12629,9 +12012,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Neil Shroff
-                  </p>
+                  >Neil Shroff</p>
                 </div>
                 <div
                   class="framer-r9txpm"
@@ -12657,9 +12038,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Solana Foundation, Superteam
-                  </p>
+                  >Solana Foundation, Superteam</p>
                 </div>
               </div>
             </div>
@@ -12690,17 +12069,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya is a thoughtful, driven product designer who played a key role in shaping
-                  the Cohort Builder at NextLeap. She is able to turn complex workflows into clean,
-                  intuitive designs, making the UI/UX both functional and polished.<br
-                    class="framer-text"
-                  /><br class="framer-text" />Beyond her design skills, she’s collaborative and
-                  brings positive energy to the team. Whether building from scratch or improving
-                  existing systems, Priya has the ability to handle challenging problem statements
-                  and deliver impactful outcomes. I’m certain that she’ll be a great asset to any
-                  team that she’s a part of.
-                </p>
+                >Priya is a thoughtful, driven product designer who played a key role in shaping the Cohort Builder at NextLeap. She is able to turn complex workflows into clean, intuitive designs, making the UI/UX both functional and polished.<br class="framer-text" /><br class="framer-text" />Beyond her design skills, she’s collaborative and brings positive energy to the team. Whether building from scratch or improving existing systems, Priya has the ability to handle challenging problem statements and deliver impactful outcomes. I’m certain that she’ll be a great asset to any team that she’s a part of.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -12728,20 +12097,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  <span style="--framer-font-size: 16px" class="framer-text"
-                    >Priya is a thoughtful, driven product designer who played a key role in shaping
-                    the Cohort Builder at NextLeap. She is able to turn complex workflows into
-                    clean, intuitive designs, making the UI/UX both functional and polished.</span
-                  ><span style="--framer-font-size: 16px" class="framer-text"
-                    ><br class="framer-text" /><br class="framer-text" /></span
-                  ><span style="--framer-font-size: 16px" class="framer-text"
-                    >Beyond her design skills, she’s collaborative and brings positive energy to the
-                    team. Whether building from scratch or improving existing systems, Priya has the
-                    ability to handle challenging problem statements and deliver impactful outcomes.
-                    I’m certain that she’ll be a great asset to any team that she’s a part of.</span
-                  >
-                </p>
+                ><span style="--framer-font-size: 16px" class="framer-text" >Priya is a thoughtful, driven product designer who played a key role in shaping the Cohort Builder at NextLeap. She is able to turn complex workflows into clean, intuitive designs, making the UI/UX both functional and polished.</span ><span style="--framer-font-size: 16px" class="framer-text" ><br class="framer-text" /><br class="framer-text" /></span ><span style="--framer-font-size: 16px" class="framer-text" >Beyond her design skills, she’s collaborative and brings positive energy to the team. Whether building from scratch or improving existing systems, Priya has the ability to handle challenging problem statements and deliver impactful outcomes. I’m certain that she’ll be a great asset to any team that she’s a part of.</span ></p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -12768,17 +12124,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya is a thoughtful, driven product designer who played a key role in shaping
-                  the Cohort Builder at NextLeap. She is able to turn complex workflows into clean,
-                  intuitive designs, making the UI/UX both functional and polished.<br
-                    class="framer-text"
-                  /><br class="framer-text" />Beyond her design skills, she’s collaborative and
-                  brings positive energy to the team. Whether building from scratch or improving
-                  existing systems, Priya has the ability to handle challenging problem statements
-                  and deliver impactful outcomes. I’m certain that she’ll be a great asset to any
-                  team that she’s a part of.
-                </p>
+                >Priya is a thoughtful, driven product designer who played a key role in shaping the Cohort Builder at NextLeap. She is able to turn complex workflows into clean, intuitive designs, making the UI/UX both functional and polished.<br class="framer-text" /><br class="framer-text" />Beyond her design skills, she’s collaborative and brings positive energy to the team. Whether building from scratch or improving existing systems, Priya has the ability to handle challenging problem statements and deliver impactful outcomes. I’m certain that she’ll be a great asset to any team that she’s a part of.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -12806,17 +12152,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya is a thoughtful, driven product designer who played a key role in shaping
-                  the Cohort Builder at NextLeap. She is able to turn complex workflows into clean,
-                  intuitive designs, making the UI/UX both functional and polished.<br
-                    class="framer-text"
-                  /><br class="framer-text" />Beyond her design skills, she’s collaborative and
-                  brings positive energy to the team. Whether building from scratch or improving
-                  existing systems, Priya has the ability to handle challenging problem statements
-                  and deliver impactful outcomes. I’m certain that she’ll be a great asset to any
-                  team that she’s a part of.
-                </p>
+                >Priya is a thoughtful, driven product designer who played a key role in shaping the Cohort Builder at NextLeap. She is able to turn complex workflows into clean, intuitive designs, making the UI/UX both functional and polished.<br class="framer-text" /><br class="framer-text" />Beyond her design skills, she’s collaborative and brings positive energy to the team. Whether building from scratch or improving existing systems, Priya has the ability to handle challenging problem statements and deliver impactful outcomes. I’m certain that she’ll be a great asset to any team that she’s a part of.</p>
               </div>
             </div>
             <div class="framer-11rnh05" data-framer-name="contact-card">
@@ -12876,9 +12212,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Harshvardhan Singh
-                  </p>
+                  >Harshvardhan Singh</p>
                 </div>
                 <div
                   class="framer-1vmp8t6"
@@ -12904,9 +12238,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Group Product Manager at Flipkart, formerly at NextLeap
-                  </p>
+                  >Group Product Manager at Flipkart, formerly at NextLeap</p>
                 </div>
               </div>
             </div>
@@ -12939,13 +12271,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I am thrilled to recommend Priya, an incredibly talented designer I had the
-                  pleasure of working with at NextLeap. She made significant contributions to our
-                  projects, especially the Cohort Builder, where her keen eye for aesthetics and
-                  attention to detail ensured our internal tool was both functional and visually
-                  appealing.
-                </p>
+                >I am thrilled to recommend Priya, an incredibly talented designer I had the pleasure of working with at NextLeap. She made significant contributions to our projects, especially the Cohort Builder, where her keen eye for aesthetics and attention to detail ensured our internal tool was both functional and visually appealing.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -12957,12 +12283,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya’s ability to understand user needs, voice her ideas with strong reasoning,
-                  and collaborate openly earned her the respect of our team. Beyond her work, she
-                  brought an infectious energy that made our team dynamic more enjoyable, blending
-                  professionalism with a sense of fun effortlessly.
-                </p>
+                >Priya’s ability to understand user needs, voice her ideas with strong reasoning, and collaborate openly earned her the respect of our team. Beyond her work, she brought an infectious energy that made our team dynamic more enjoyable, blending professionalism with a sense of fun effortlessly.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -12989,13 +12310,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I am thrilled to recommend Priya, an incredibly talented designer I had the
-                  pleasure of working with at NextLeap. She made significant contributions to our
-                  projects, especially the Cohort Builder, where her keen eye for aesthetics and
-                  attention to detail ensured our internal tool was both functional and visually
-                  appealing.
-                </p>
+                >I am thrilled to recommend Priya, an incredibly talented designer I had the pleasure of working with at NextLeap. She made significant contributions to our projects, especially the Cohort Builder, where her keen eye for aesthetics and attention to detail ensured our internal tool was both functional and visually appealing.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13006,12 +12321,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya’s ability to understand user needs, voice her ideas with strong reasoning,
-                  and collaborate openly earned her the respect of our team. Beyond her work, she
-                  brought an infectious energy that made our team dynamic more enjoyable, blending
-                  professionalism with a sense of fun effortlessly.
-                </p>
+                >Priya’s ability to understand user needs, voice her ideas with strong reasoning, and collaborate openly earned her the respect of our team. Beyond her work, she brought an infectious energy that made our team dynamic more enjoyable, blending professionalism with a sense of fun effortlessly.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -13038,13 +12348,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I am thrilled to recommend Priya, an incredibly talented designer I had the
-                  pleasure of working with at NextLeap. She made significant contributions to our
-                  projects, especially the Cohort Builder, where her keen eye for aesthetics and
-                  attention to detail ensured our internal tool was both functional and visually
-                  appealing.
-                </p>
+                >I am thrilled to recommend Priya, an incredibly talented designer I had the pleasure of working with at NextLeap. She made significant contributions to our projects, especially the Cohort Builder, where her keen eye for aesthetics and attention to detail ensured our internal tool was both functional and visually appealing.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13055,12 +12359,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya’s ability to understand user needs, voice her ideas with strong reasoning,
-                  and collaborate openly earned her the respect of our team. Beyond her work, she
-                  brought an infectious energy that made our team dynamic more enjoyable, blending
-                  professionalism with a sense of fun effortlessly.
-                </p>
+                >Priya’s ability to understand user needs, voice her ideas with strong reasoning, and collaborate openly earned her the respect of our team. Beyond her work, she brought an infectious energy that made our team dynamic more enjoyable, blending professionalism with a sense of fun effortlessly.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -13088,13 +12387,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I am thrilled to recommend Priya, an incredibly talented designer I had the
-                  pleasure of working with at NextLeap. She made significant contributions to our
-                  projects, especially the Cohort Builder, where her keen eye for aesthetics and
-                  attention to detail ensured our internal tool was both functional and visually
-                  appealing.
-                </p>
+                >I am thrilled to recommend Priya, an incredibly talented designer I had the pleasure of working with at NextLeap. She made significant contributions to our projects, especially the Cohort Builder, where her keen eye for aesthetics and attention to detail ensured our internal tool was both functional and visually appealing.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13106,12 +12399,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  Priya’s ability to understand user needs, voice her ideas with strong reasoning,
-                  and collaborate openly earned her the respect of our team. Beyond her work, she
-                  brought an infectious energy that made our team dynamic more enjoyable, blending
-                  professionalism with a sense of fun effortlessly.
-                </p>
+                >Priya’s ability to understand user needs, voice her ideas with strong reasoning, and collaborate openly earned her the respect of our team. Beyond her work, she brought an infectious energy that made our team dynamic more enjoyable, blending professionalism with a sense of fun effortlessly.</p>
               </div>
             </div>
             <div class="framer-1cj399f" data-framer-name="contact-card">
@@ -13177,9 +12465,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Harsh Doshi
-                  </p>
+                  >Harsh Doshi</p>
                 </div>
                 <div
                   class="framer-1n5dt50"
@@ -13205,9 +12491,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Co-founder at Field, LxD Labs, formerly at Nextleap
-                  </p>
+                  >Co-founder at Field, LxD Labs, formerly at Nextleap</p>
                 </div>
               </div>
             </div>
@@ -13238,11 +12522,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I worked with Priya on the Cohort Builder project at NextLeap, and she made the
-                  design-to-development process smooth. Her handoffs were clear, organised, and easy
-                  to follow, saving me time.
-                </p>
+                >I worked with Priya on the Cohort Builder project at NextLeap, and she made the design-to-development process smooth. Her handoffs were clear, organised, and easy to follow, saving me time.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13254,12 +12534,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  She understood technical limits; if something wasn’t feasible within the timeline,
-                  she quickly suggested smart alternatives. Priya’s attention to detail and
-                  positive, collaborative attitude made it easy to work together and bring the
-                  project to life smoothly.
-                </p>
+                >She understood technical limits; if something wasn’t feasible within the timeline, she quickly suggested smart alternatives. Priya’s attention to detail and positive, collaborative attitude made it easy to work together and bring the project to life smoothly.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -13286,11 +12561,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I worked with Priya on the Cohort Builder project at NextLeap, and she made the
-                  design-to-development process smooth. Her handoffs were clear, organised, and easy
-                  to follow, saving me time.
-                </p>
+                >I worked with Priya on the Cohort Builder project at NextLeap, and she made the design-to-development process smooth. Her handoffs were clear, organised, and easy to follow, saving me time.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13301,12 +12572,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  She understood technical limits; if something wasn’t feasible within the timeline,
-                  she quickly suggested smart alternatives. Priya’s attention to detail and
-                  positive, collaborative attitude made it easy to work together and bring the
-                  project to life smoothly.
-                </p>
+                >She understood technical limits; if something wasn’t feasible within the timeline, she quickly suggested smart alternatives. Priya’s attention to detail and positive, collaborative attitude made it easy to work together and bring the project to life smoothly.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -13333,11 +12599,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I worked with Priya on the Cohort Builder project at NextLeap, and she made the
-                  design-to-development process smooth. Her handoffs were clear, organised, and easy
-                  to follow, saving me time.
-                </p>
+                >I worked with Priya on the Cohort Builder project at NextLeap, and she made the design-to-development process smooth. Her handoffs were clear, organised, and easy to follow, saving me time.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13348,12 +12610,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  She understood technical limits; if something wasn’t feasible within the timeline,
-                  she quickly suggested smart alternatives. Priya’s attention to detail and
-                  positive, collaborative attitude made it easy to work together and bring the
-                  project to life smoothly.
-                </p>
+                >She understood technical limits; if something wasn’t feasible within the timeline, she quickly suggested smart alternatives. Priya’s attention to detail and positive, collaborative attitude made it easy to work together and bring the project to life smoothly.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -13381,11 +12638,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  I worked with Priya on the Cohort Builder project at NextLeap, and she made the
-                  design-to-development process smooth. Her handoffs were clear, organised, and easy
-                  to follow, saving me time.
-                </p>
+                >I worked with Priya on the Cohort Builder project at NextLeap, and she made the design-to-development process smooth. Her handoffs were clear, organised, and easy to follow, saving me time.</p>
                 <p
                   style="
                     --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13397,12 +12650,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  She understood technical limits; if something wasn’t feasible within the timeline,
-                  she quickly suggested smart alternatives. Priya’s attention to detail and
-                  positive, collaborative attitude made it easy to work together and bring the
-                  project to life smoothly.
-                </p>
+                >She understood technical limits; if something wasn’t feasible within the timeline, she quickly suggested smart alternatives. Priya’s attention to detail and positive, collaborative attitude made it easy to work together and bring the project to life smoothly.</p>
               </div>
             </div>
             <div class="framer-1vouzz0" data-framer-name="contact-card">
@@ -13468,9 +12716,7 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Amit Sharma
-                  </p>
+                  >Amit Sharma</p>
                 </div>
                 <div
                   class="framer-rg8bux"
@@ -13496,15 +12742,13 @@
                       --framer-text-color: rgb(0, 38, 229);
                     "
                     class="framer-text"
-                  >
-                    Technical Architect at super.money, formerly at Nextleap
-                  </p>
+                  >Technical Architect at super.money, formerly at Nextleap</p>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="framer-fnrzk3" data-border="true" data-framer-name="About">
+        <div class="framer-fnrzk3" data-border="true" data-framer-name="About" id="about">
           <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
             <div class="framer-1aqxdoa" data-framer-name="Image">
               <div
@@ -13693,9 +12937,7 @@
                   --framer-text-transform: uppercase;
                 "
                 class="framer-text"
-              >
-                about
-              </p>
+              >about</p>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
               <div
@@ -13724,19 +12966,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  I'm a
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >self-taught designer</span
-                  >
-                  with a background in engineering.
-                </p>
+                >I'm a <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >self-taught designer</span > with a background in engineering.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13751,19 +12981,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  My expertise lies in creating user-centric experiences for
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >web and mobile</span
-                  ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span
-                  >platforms, ranging from data-heavy dashboards to sleek landing pages.
-                </p>
+                >My expertise lies in creating user-centric experiences for <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >web and mobile</span ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span >platforms, ranging from data-heavy dashboards to sleek landing pages.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13778,10 +12996,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  When I'm not designing, you can find me at the gym, cuddling with my cat, diving
-                  into a good book, or experimenting in the kitchen.
-                </p>
+                >When I'm not designing, you can find me at the gym, cuddling with my cat, diving into a good book, or experimenting in the kitchen.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -13811,19 +13026,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  I'm a
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >self-taught designer</span
-                  >
-                  with a background in engineering.
-                </p>
+                >I'm a <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >self-taught designer</span > with a background in engineering.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13838,19 +13041,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  My expertise lies in creating user-centric experiences for
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >web and mobile</span
-                  ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span
-                  >platforms, ranging from data-heavy dashboards to sleek landing pages.
-                </p>
+                >My expertise lies in creating user-centric experiences for <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >web and mobile</span ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span >platforms, ranging from data-heavy dashboards to sleek landing pages.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13865,10 +13056,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  When I'm not designing, you can find me at the gym, cuddling with my cat, diving
-                  into a good book, or experimenting in the kitchen.
-                </p>
+                >When I'm not designing, you can find me at the gym, cuddling with my cat, diving into a good book, or experimenting in the kitchen.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -13898,19 +13086,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  I'm a
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >self-taught designer</span
-                  >
-                  with a background in engineering.
-                </p>
+                >I'm a <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >self-taught designer</span > with a background in engineering.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13925,19 +13101,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  My expertise lies in creating user-centric experiences for
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >web and mobile</span
-                  ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span
-                  >platforms, ranging from data-heavy dashboards to sleek landing pages.
-                </p>
+                >My expertise lies in creating user-centric experiences for <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >web and mobile</span ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span >platforms, ranging from data-heavy dashboards to sleek landing pages.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -13952,10 +13116,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  When I'm not designing, you can find me at the gym, cuddling with my cat, diving
-                  into a good book, or experimenting in the kitchen.
-                </p>
+                >When I'm not designing, you can find me at the gym, cuddling with my cat, diving into a good book, or experimenting in the kitchen.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -13985,19 +13146,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  I'm a
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >self-taught designer</span
-                  >
-                  with a background in engineering.
-                </p>
+                >I'm a <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >self-taught designer</span > with a background in engineering.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -14012,19 +13161,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  My expertise lies in creating user-centric experiences for
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >web and mobile</span
-                  ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span
-                  >platforms, ranging from data-heavy dashboards to sleek landing pages.
-                </p>
+                >My expertise lies in creating user-centric experiences for <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >web and mobile</span ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span >platforms, ranging from data-heavy dashboards to sleek landing pages.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -14039,10 +13176,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  When I'm not designing, you can find me at the gym, cuddling with my cat, diving
-                  into a good book, or experimenting in the kitchen.
-                </p>
+                >When I'm not designing, you can find me at the gym, cuddling with my cat, diving into a good book, or experimenting in the kitchen.</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -14072,19 +13206,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  I'm a
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >self-taught designer</span
-                  >
-                  with a background in engineering.
-                </p>
+                >I'm a <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >self-taught designer</span > with a background in engineering.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -14099,19 +13221,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  My expertise lies in creating user-centric experiences for
-                  <span
-                    style="
-                      --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=;
-                      --framer-font-weight: 600;
-                      --framer-text-color: rgb(0, 38, 229);
-                    "
-                    class="framer-text"
-                    >web and mobile</span
-                  ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span
-                  >platforms, ranging from data-heavy dashboards to sleek landing pages.
-                </p>
+                >My expertise lies in creating user-centric experiences for <span style=" --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtc2VtaWJvbGQ=; --framer-font-weight: 600; --framer-text-color: rgb(0, 38, 229); " class="framer-text" >web and mobile</span ><span style="--framer-text-color: rgb(0, 38, 229)" class="framer-text"> </span >platforms, ranging from data-heavy dashboards to sleek landing pages.</p>
                 <p
                   style="
                     --font-selector: RlM7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
@@ -14126,10 +13236,7 @@
                     );
                   "
                   class="framer-text"
-                >
-                  When I'm not designing, you can find me at the gym, cuddling with my cat, diving
-                  into a good book, or experimenting in the kitchen.
-                </p>
+                >When I'm not designing, you can find me at the gym, cuddling with my cat, diving into a good book, or experimenting in the kitchen.</p>
               </div>
             </div>
           </div>
@@ -14161,9 +13268,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  process &amp; philosophy
-                </p>
+                >process &amp; philosophy</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
@@ -14191,9 +13296,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  process &amp; philosophy
-                </p>
+                >process &amp; philosophy</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -14221,9 +13324,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  process &amp; philosophy
-                </p>
+                >process &amp; philosophy</p>
               </div>
             </div>
             <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -14251,9 +13352,7 @@
                     --framer-text-color: rgb(0, 38, 229);
                   "
                   class="framer-text"
-                >
-                  process &amp; philosophy
-                </p>
+                >process &amp; philosophy</p>
               </div>
             </div>
           </div>
@@ -14287,9 +13386,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        look good, work well.
-                      </p>
+                      >look good, work well.</p>
                     </div>
                   </div>
                   <div
@@ -14320,9 +13417,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        look good, work well.
-                      </p>
+                      >look good, work well.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -14351,9 +13446,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        look good, work well.
-                      </p>
+                      >look good, work well.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
@@ -14384,9 +13477,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        I create designs that are both aesthetically pleasing and functional.
-                      </p>
+                      >I create designs that are both aesthetically pleasing and functional.</p>
                     </div>
                   </div>
                   <div
@@ -14419,9 +13510,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        I create designs that are both aesthetically pleasing and functional.
-                      </p>
+                      >I create designs that are both aesthetically pleasing and functional.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -14451,9 +13540,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        I create designs that are both aesthetically pleasing and functional.
-                      </p>
+                      >I create designs that are both aesthetically pleasing and functional.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -14484,9 +13571,7 @@
                           );
                         "
                         class="framer-text"
-                      >
-                        I create designs that are both aesthetically pleasing and functional.
-                      </p>
+                      >I create designs that are both aesthetically pleasing and functional.</p>
                     </div>
                   </div>
                 </div>
@@ -14520,9 +13605,7 @@
                             --framer-text-color: rgb(0, 38, 229);
                           "
                           class="framer-text"
-                        >
-                          keep it simple.
-                        </p>
+                        >keep it simple.</p>
                       </div>
                     </div>
                     <div class="ssr-variant hidden-vblpe5 hidden-1qtys85 hidden-72rtr7">
@@ -14551,9 +13634,7 @@
                             --framer-text-color: rgb(0, 38, 229);
                           "
                           class="framer-text"
-                        >
-                          keep it simple.
-                        </p>
+                        >keep it simple.</p>
                       </div>
                     </div>
                     <div class="ssr-variant hidden-1cz4mzu hidden-1qtys85">
@@ -14581,10 +13662,7 @@
                             --framer-text-color: rgb(0, 38, 229);
                           "
                           class="framer-text"
-                        >
-                          By honing in on what’s necessary, I create designs that are easy to
-                          understand.
-                        </p>
+                        >By honing in on what’s necessary, I create designs that are easy to understand.</p>
                       </div>
                     </div>
                     <div class="ssr-variant hidden-vblpe5 hidden-1qtys85 hidden-72rtr7">
@@ -14611,10 +13689,7 @@
                             --framer-text-color: rgb(0, 38, 229);
                           "
                           class="framer-text"
-                        >
-                          By honing in on what’s necessary, I create designs that are easy to
-                          understand.
-                        </p>
+                        >By honing in on what’s necessary, I create designs that are easy to understand.</p>
                       </div>
                     </div>
                     <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-72rtr7">
@@ -14642,10 +13717,7 @@
                             --framer-text-color: rgb(0, 38, 229);
                           "
                           class="framer-text"
-                        >
-                          By honing in on what’s necessary, I create designs that are easy to
-                          understand.
-                        </p>
+                        >By honing in on what’s necessary, I create designs that are easy to understand.</p>
                       </div>
                     </div>
                   </div>
@@ -14679,9 +13751,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        keep it simple.
-                      </p>
+                      >keep it simple.</p>
                     </div>
                     <div
                       class="framer-1n3qsgl"
@@ -14707,10 +13777,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        By honing in on what’s necessary, I create designs that are easy to
-                        understand.
-                      </p>
+                      >By honing in on what’s necessary, I create designs that are easy to understand.</p>
                     </div>
                   </div>
                 </div>
@@ -14745,9 +13812,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        all about balance.
-                      </p>
+                      >all about balance.</p>
                     </div>
                   </div>
                   <div
@@ -14778,9 +13843,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        all about balance.
-                      </p>
+                      >all about balance.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -14809,9 +13872,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        all about balance.
-                      </p>
+                      >all about balance.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
@@ -14839,10 +13900,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I strive to create products people love while also meeting business
-                        objectives.
-                      </p>
+                      >I strive to create products people love while also meeting business objectives.</p>
                     </div>
                   </div>
                   <div
@@ -14872,10 +13930,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I strive to create products people love while also meeting business
-                        objectives.
-                      </p>
+                      >I strive to create products people love while also meeting business objectives.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -14902,10 +13957,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I strive to create products people love while also meeting business
-                        objectives.
-                      </p>
+                      >I strive to create products people love while also meeting business objectives.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -14933,10 +13985,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I strive to create products people love while also meeting business
-                        objectives.
-                      </p>
+                      >I strive to create products people love while also meeting business objectives.</p>
                     </div>
                   </div>
                 </div>
@@ -14969,9 +14018,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        team up.
-                      </p>
+                      >team up.</p>
                     </div>
                   </div>
                   <div
@@ -15002,9 +14049,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        team up.
-                      </p>
+                      >team up.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -15033,9 +14078,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        team up.
-                      </p>
+                      >team up.</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
@@ -15063,10 +14106,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I believe great products come from close collaboration across teams (like
-                        engineering &amp; product).
-                      </p>
+                      >I believe great products come from close collaboration across teams (like engineering &amp; product).</p>
                     </div>
                   </div>
                   <div
@@ -15096,10 +14136,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I believe great products come from close collaboration across teams (like
-                        engineering &amp; product).
-                      </p>
+                      >I believe great products come from close collaboration across teams (like engineering &amp; product).</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
@@ -15126,10 +14163,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I believe great products come from close collaboration across teams (like
-                        engineering &amp; product).
-                      </p>
+                      >I believe great products come from close collaboration across teams (like engineering &amp; product).</p>
                     </div>
                   </div>
                   <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
@@ -15157,10 +14191,7 @@
                           --framer-text-color: rgb(0, 38, 229);
                         "
                         class="framer-text"
-                      >
-                        I believe great products come from close collaboration across teams (like
-                        engineering &amp; product).
-                      </p>
+                      >I believe great products come from close collaboration across teams (like engineering &amp; product).</p>
                     </div>
                   </div>
                 </div>
@@ -15202,18 +14233,7 @@
                       --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                     "
                     class="framer-text"
-                  >
-                    Let’s create something
-                    <span
-                      style="
-                        --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                        --framer-font-style: italic;
-                      "
-                      class="framer-text"
-                      >great</span
-                    >
-                    together.
-                  </p>
+                  >Let’s create something <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >great</span > together.</p>
                 </div>
                 <div
                   class="framer-jfr4t7"
@@ -15258,9 +14278,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        powered by french press &amp; bench press
-                      </p>
+                      >powered by french press &amp; bench press</p>
                     </div>
                     <div
                       class="framer-1ijfpxh"
@@ -15288,9 +14306,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        last updated in March '25
-                      </p>
+                      >last updated in March '25</p>
                     </div>
                   </div>
                   <div
@@ -15344,9 +14360,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Email
-                          </p>
+                          >Email</p>
                         </div></a
                       >
                     </div>
@@ -15394,9 +14408,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            X (Twitter )
-                          </p>
+                          >X (Twitter )</p>
                         </div>
                         <div class="framer-1oymmf-container">
                           <div style="display: contents"></div></div
@@ -15446,9 +14458,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            LinkedIn
-                          </p>
+                          >LinkedIn</p>
                         </div>
                         <div class="framer-s4vl7k-container">
                           <div style="display: contents"></div></div
@@ -15498,9 +14508,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Résumé
-                          </p>
+                          >Résumé</p>
                         </div>
                         <div class="framer-1hov0r4-container" data-framer-name="drive" name="drive">
                           <div style="display: contents"></div></div
@@ -15550,9 +14558,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Github
-                          </p>
+                          >Github</p>
                         </div>
                         <div class="framer-xt1zuy-container">
                           <div style="display: contents"></div></div
@@ -15636,18 +14642,7 @@
                       --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                     "
                     class="framer-text"
-                  >
-                    Let’s create something
-                    <span
-                      style="
-                        --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                        --framer-font-style: italic;
-                      "
-                      class="framer-text"
-                      >great</span
-                    >
-                    together.
-                  </p>
+                  >Let’s create something <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >great</span > together.</p>
                 </div>
                 <div
                   class="framer-jfr4t7"
@@ -15692,9 +14687,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        powered by french press &amp; bench press
-                      </p>
+                      >powered by french press &amp; bench press</p>
                     </div>
                     <div
                       class="framer-1ijfpxh"
@@ -15722,9 +14715,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        last updated in March '25
-                      </p>
+                      >last updated in March '25</p>
                     </div>
                   </div>
                   <div
@@ -15778,9 +14769,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Email
-                          </p>
+                          >Email</p>
                         </div></a
                       >
                     </div>
@@ -15828,9 +14817,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            X (Twitter )
-                          </p>
+                          >X (Twitter )</p>
                         </div>
                         <div class="framer-1oymmf-container">
                           <div style="display: contents"></div></div
@@ -15880,9 +14867,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            LinkedIn
-                          </p>
+                          >LinkedIn</p>
                         </div>
                         <div class="framer-s4vl7k-container">
                           <div style="display: contents"></div></div
@@ -15932,9 +14917,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Résumé
-                          </p>
+                          >Résumé</p>
                         </div>
                         <div class="framer-1hov0r4-container" data-framer-name="drive" name="drive">
                           <div style="display: contents"></div></div
@@ -15984,9 +14967,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Github
-                          </p>
+                          >Github</p>
                         </div>
                         <div class="framer-xt1zuy-container">
                           <div style="display: contents"></div></div
@@ -16070,18 +15051,7 @@
                       --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                     "
                     class="framer-text"
-                  >
-                    Let’s create something
-                    <span
-                      style="
-                        --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                        --framer-font-style: italic;
-                      "
-                      class="framer-text"
-                      >great</span
-                    >
-                    together.
-                  </p>
+                  >Let’s create something <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >great</span > together.</p>
                 </div>
                 <div
                   class="framer-jfr4t7"
@@ -16127,9 +15097,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        powered by french press &amp; bench press
-                      </p>
+                      >powered by french press &amp; bench press</p>
                     </div>
                     <div
                       class="framer-1ijfpxh"
@@ -16158,9 +15126,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        last updated in March '25
-                      </p>
+                      >last updated in March '25</p>
                     </div>
                   </div>
                   <div
@@ -16214,9 +15180,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Email
-                          </p>
+                          >Email</p>
                         </div></a
                       >
                     </div>
@@ -16264,9 +15228,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            X (Twitter )
-                          </p>
+                          >X (Twitter )</p>
                         </div>
                         <div class="framer-1oymmf-container">
                           <div style="display: contents"></div></div
@@ -16316,9 +15278,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            LinkedIn
-                          </p>
+                          >LinkedIn</p>
                         </div>
                         <div class="framer-s4vl7k-container">
                           <div style="display: contents"></div></div
@@ -16368,9 +15328,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Résumé
-                          </p>
+                          >Résumé</p>
                         </div>
                         <div class="framer-1hov0r4-container" data-framer-name="drive" name="drive">
                           <div style="display: contents"></div></div
@@ -16420,9 +15378,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Github
-                          </p>
+                          >Github</p>
                         </div>
                         <div class="framer-xt1zuy-container">
                           <div style="display: contents"></div></div
@@ -16506,18 +15462,7 @@
                       --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                     "
                     class="framer-text"
-                  >
-                    Let’s create something
-                    <span
-                      style="
-                        --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                        --framer-font-style: italic;
-                      "
-                      class="framer-text"
-                      >great</span
-                    >
-                    together.
-                  </p>
+                  >Let’s create something <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >great</span > together.</p>
                 </div>
                 <div
                   class="framer-jfr4t7"
@@ -16562,9 +15507,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        powered by french press &amp; bench press
-                      </p>
+                      >powered by french press &amp; bench press</p>
                     </div>
                     <div
                       class="framer-1ijfpxh"
@@ -16592,9 +15535,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        last updated in March '25
-                      </p>
+                      >last updated in March '25</p>
                     </div>
                   </div>
                   <div
@@ -16648,9 +15589,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Email
-                          </p>
+                          >Email</p>
                         </div></a
                       >
                     </div>
@@ -16698,9 +15637,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            X (Twitter )
-                          </p>
+                          >X (Twitter )</p>
                         </div>
                         <div class="framer-1oymmf-container">
                           <div style="display: contents"></div></div
@@ -16750,9 +15687,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            LinkedIn
-                          </p>
+                          >LinkedIn</p>
                         </div>
                         <div class="framer-s4vl7k-container">
                           <div style="display: contents"></div></div
@@ -16802,9 +15737,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Résumé
-                          </p>
+                          >Résumé</p>
                         </div>
                         <div class="framer-1hov0r4-container" data-framer-name="drive" name="drive">
                           <div style="display: contents"></div></div
@@ -16854,9 +15787,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Github
-                          </p>
+                          >Github</p>
                         </div>
                         <div class="framer-xt1zuy-container">
                           <div style="display: contents"></div></div
@@ -16940,18 +15871,7 @@
                       --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                     "
                     class="framer-text"
-                  >
-                    Let’s create something
-                    <span
-                      style="
-                        --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=;
-                        --framer-font-style: italic;
-                      "
-                      class="framer-text"
-                      >great</span
-                    >
-                    together.
-                  </p>
+                  >Let’s create something <span style=" --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1pdGFsaWM=; --framer-font-style: italic; " class="framer-text" >great</span > together.</p>
                 </div>
                 <div
                   class="framer-jfr4t7"
@@ -16996,9 +15916,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        powered by french press &amp; bench press
-                      </p>
+                      >powered by french press &amp; bench press</p>
                     </div>
                     <div
                       class="framer-1ijfpxh"
@@ -17026,9 +15944,7 @@
                           --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                         "
                         class="framer-text"
-                      >
-                        last updated in March '25
-                      </p>
+                      >last updated in March '25</p>
                     </div>
                   </div>
                   <div
@@ -17082,9 +15998,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Email
-                          </p>
+                          >Email</p>
                         </div></a
                       >
                     </div>
@@ -17132,9 +16046,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            X (Twitter )
-                          </p>
+                          >X (Twitter )</p>
                         </div>
                         <div class="framer-1oymmf-container">
                           <div style="display: contents"></div></div
@@ -17184,9 +16096,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            LinkedIn
-                          </p>
+                          >LinkedIn</p>
                         </div>
                         <div class="framer-s4vl7k-container">
                           <div style="display: contents"></div></div
@@ -17236,9 +16146,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Résumé
-                          </p>
+                          >Résumé</p>
                         </div>
                         <div class="framer-1hov0r4-container" data-framer-name="drive" name="drive">
                           <div style="display: contents"></div></div
@@ -17288,9 +16196,7 @@
                               --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
                             "
                             class="framer-text"
-                          >
-                            Github
-                          </p>
+                          >Github</p>
                         </div>
                         <div class="framer-xt1zuy-container">
                           <div style="display: contents"></div></div
@@ -17352,30 +16258,6 @@
               border-radius: 0;
             "
           ></div>
-        </div>
-        <div
-          class="framer-1tiwhe2"
-          data-framer-appear-id="1tiwhe2"
-          style="opacity: 0.001; transform: none"
-        >
-          <div
-            data-framer-component-type="SVG"
-            data-framer-name="Mask group"
-            style="
-              image-rendering: pixelated;
-              flex-shrink: 0;
-              fill: rgba(0, 0, 0, 1);
-              color: rgba(0, 0, 0, 1);
-            "
-            class="framer-7ngfn"
-            aria-hidden="true"
-          >
-            <div class="svgContainer" style="width: 100%; height: 100%; aspect-ratio: inherit">
-              <svg style="width: 100%; height: 100%" viewBox="0 0 1440 800">
-                <use href="#svg2072436173_1400" />
-              </svg>
-            </div>
-          </div>
         </div>
       </div>
       <div id="overlay"></div>
@@ -18115,7 +16997,7 @@
       })()
     </script>
     <script type="framer/appear" id="__framer__appearAnimationsContent">
-      {"1tiwhe2":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":0},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"bounce":0.2,"delay":0.2,"duration":0.8,"type":"spring"},"x":0,"y":0}}}}
+      {}
     </script>
     <script type="framer/appear" id="__framer__breakpoints">
       [{"hash":"72rtr7","mediaQuery":"(min-width: 1440px)"},{"hash":"vblpe5","mediaQuery":"(min-width: 1200px) and (max-width: 1439px)"},{"hash":"1qtys85","mediaQuery":"(min-width: 810px) and (max-width: 1199px)"},{"hash":"1cz4mzu","mediaQuery":"(min-width: 600px) and (max-width: 809px)"},{"hash":"8ft5xo","mediaQuery":"(max-width: 599px)"}]
@@ -18172,11 +17054,11 @@
     /><link
       rel="modulepreload"
       fetchpriority="low"
-      href="https://framerusercontent.com/sites/1xTcFl1ufvHJwqC8sNwxjP/shared-lib.DHBedcRe.mjs"
+      href="/js/shared-lib.mjs"
     /><link
       rel="modulepreload"
       fetchpriority="low"
-      href="https://framerusercontent.com/sites/1xTcFl1ufvHJwqC8sNwxjP/QOTAtConT.BATB6pUg.mjs"
+      href="/js/QOTAtConT.mjs"
     /><link
       rel="modulepreload"
       fetchpriority="low"
@@ -18249,46 +17131,7 @@
           fill="#0026E5"
         />
       </svg>
-      <svg width="1440" height="800" viewBox="0 0 1440 800" fill="none" id="svg2072436173_1400">
-        <mask
-          id="svg2072436173_1400_mask0_1660_1648"
-          style="mask-type: alpha"
-          maskUnits="userSpaceOnUse"
-          x="0"
-          y="0"
-          width="1440"
-          height="800"
-        >
-          <path
-            d="M160.888 800V0M240.833 800V0M320.777 800V0M400.722 800V0M81.4434 800V0M560.111 800V0M640.056 800V0M720 800V0M799.944 800V0M480.666 800V0M959.833 800V0M1039.78 800V0M1119.72 800V0M1199.67 800V0M880.389 800V0M1359.06 800V0M1279.61 800V0M1439 79.5L0.999306 79.5M1440 160H0.999306M1440 240H0.999306M1440 320H0.999306M1439.5 400H0.499653M1439.5 480H0.499653M1439.5 560H0.499653M1439 640H0M1439 720H0"
-            stroke="#0026E5"
-            stroke-opacity="0.6"
-          />
-        </mask>
-        <g mask="url(#svg2072436173_1400_mask0_1660_1648)">
-          <g filter="url(#svg2072436173_1400_filter0_f_1660_1648)">
-            <path
-              d="M1263.12 203.113C1263.12 366.042 1020.18 619.001 720.5 619.001C420.817 619.001 177.875 366.042 177.875 203.113C177.875 40.1845 420.817 132.289 720.5 132.289C1020.18 132.289 1263.12 40.1845 1263.12 203.113Z"
-              fill="#0026E5"
-            />
-          </g>
-        </g>
-        <defs>
-          <filter
-            id="svg2072436173_1400_filter0_f_1660_1648"
-            x="-15.9874"
-            y="-87.5094"
-            width="1472.98"
-            height="900.372"
-            filterUnits="userSpaceOnUse"
-            color-interpolation-filters="sRGB"
-          >
-            <feFlood flood-opacity="0" result="BackgroundImageFix" />
-            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
-            <feGaussianBlur stdDeviation="96.9315" result="effect1_foregroundBlur_1660_1648" />
-          </filter>
-        </defs>
-      </svg>
+
     </div>
   </body>
 </html>
