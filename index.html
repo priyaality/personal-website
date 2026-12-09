@@ -81,6 +81,69 @@
         display: none !important;
       }
     </style>
+    <style data-rbac-card>
+      /* Case-study cards (RBAC, major incidents) in "selected company work" — reuses the hidden
+         SuperDivide card component (framer-VC3M0) with its own content. */
+      .framer-PNKZe :is(.framer-pwrbac-container, .framer-pwmim-container) {
+        flex: none;
+        height: auto;
+        position: relative;
+        width: 100%;
+        z-index: 1;
+      }
+      :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-2hehl9 {
+        background-color: var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229));
+      }
+      :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-15qsm8z {
+        --border-bottom-width: 0px !important;
+      }
+      /* Cream line under the RBAC image so it separates from the major-incidents image below. */
+      .framer-pwrbac-container .framer-2hehl9::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 1px;
+        background-color: var(--token-b119e20c-779f-4a84-8b80-403b26a9c4ef, rgb(255, 243, 224));
+        z-index: 1;
+        pointer-events: none;
+      }
+      /* No visible CTA: the link stretches over the whole right-hand content
+         area so clicking anywhere there opens the case study. The CTA text is
+         kept for screen readers only. */
+      :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-1xbbkwa {
+        position: absolute !important;
+        inset: 0;
+        z-index: 2;
+        width: auto !important;
+        height: auto !important;
+      }
+      :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-1xbbkwa > * {
+        position: absolute !important;
+        width: 1px !important;
+        height: 1px !important;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+      /* Description matches the testimonial card text: 20px / 18px / 16px, 160% leading. */
+      :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-y15lrf .framer-text {
+        --framer-font-size: 16px !important;
+        --framer-line-height: 160% !important;
+      }
+      @media (min-width: 810px) {
+        :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-y15lrf .framer-text {
+          --framer-font-size: 18px !important;
+        }
+      }
+      @media (min-width: 1200px) {
+        :is(.framer-pwrbac-container, .framer-pwmim-container) .framer-y15lrf .framer-text {
+          --framer-font-size: 20px !important;
+        }
+      }
+    </style>
     <style data-about-split>
       /* The about text column's padding was added on top of an equal flex share,
          so that side rendered 120px wider than the photo. Lock both sides to half
@@ -6533,6 +6596,2058 @@
           </div>
         </div>
         <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
+          <div class="framer-pwrbac-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-1ch9dqf"
+              data-framer-name="Desktop"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 1px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        width="2163"
+                        height="1443"
+                        src="/images/rbac.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="calc(min(max(100vw, 1px), 100vw) / 2)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 48px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Enabling hybrid access control on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams provide access on Atomicwork, with custom roles, scoped permissions, and role + attribute based assignment.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/ZBFVAvYHJxYHqe8lJ6pKy9/RBAC?node-id=1-42&amp;viewport=-5984%2C79%2C0.46&amp;t=hJnDbfUzZA7U34Dr-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
+          <div class="framer-pwrbac-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-1ccmg2j"
+              data-framer-name="Desktop 2"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 1px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        width="2163"
+                        height="1443"
+                        src="/images/rbac.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="calc(min(max(100vw, 1px), 100vw) / 2)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 48px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Enabling hybrid access control on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams provide access on Atomicwork, with custom roles, scoped permissions, and role + attribute based assignment.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/ZBFVAvYHJxYHqe8lJ6pKy9/RBAC?node-id=1-42&amp;viewport=-5984%2C79%2C0.46&amp;t=hJnDbfUzZA7U34Dr-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
+          <div class="framer-pwrbac-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-b3elqa"
+              data-framer-name="Phone"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 1px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        loading="lazy"
+                        width="2163"
+                        height="1443"
+                        src="/images/rbac.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="100vw"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 24px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Enabling hybrid access control on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams provide access on Atomicwork, with custom roles, scoped permissions, and role + attribute based assignment.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/ZBFVAvYHJxYHqe8lJ6pKy9/RBAC?node-id=1-42&amp;viewport=-5984%2C79%2C0.46&amp;t=hJnDbfUzZA7U34Dr-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
+          <div class="framer-pwrbac-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-lt5566"
+              data-framer-name="Small Tablet"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 0px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 1px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        loading="lazy"
+                        width="2163"
+                        height="1443"
+                        src="/images/rbac.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="min(max(100vw, 1px), 100vw)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 1px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                    data-border="true"
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 32px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Enabling hybrid access control on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams provide access on Atomicwork, with custom roles, scoped permissions, and role + attribute based assignment.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/ZBFVAvYHJxYHqe8lJ6pKy9/RBAC?node-id=1-42&amp;viewport=-5984%2C79%2C0.46&amp;t=hJnDbfUzZA7U34Dr-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
+          <div class="framer-pwrbac-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-n9yyaj"
+              data-framer-name="Tablet"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 1px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        width="2163"
+                        height="1443"
+                        src="/images/rbac.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="calc(min(max(100vw, 1px), 100vw) / 2)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 32px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Enabling hybrid access control on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams provide access on Atomicwork, with custom roles, scoped permissions, and role + attribute based assignment.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/ZBFVAvYHJxYHqe8lJ6pKy9/RBAC?node-id=1-42&amp;viewport=-5984%2C79%2C0.46&amp;t=hJnDbfUzZA7U34Dr-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
+          <div class="framer-pwmim-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-1ch9dqf"
+              data-framer-name="Desktop"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 1px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        width="2163"
+                        height="1443"
+                        src="/images/major-incidents.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="calc(min(max(100vw, 1px), 100vw) / 2)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 48px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Managing major incidents on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams declare, review, and manage high-severity (aka major) incidents on Atomicwork.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/P3AUAUHBJEPkarqvN7KCEH/Major-incident-Management?node-id=1-42&amp;viewport=-107%2C-56%2C0.58&amp;t=cGnF0gzGagMoDlVD-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
+          <div class="framer-pwmim-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-1ccmg2j"
+              data-framer-name="Desktop 2"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 1px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        width="2163"
+                        height="1443"
+                        src="/images/major-incidents.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="calc(min(max(100vw, 1px), 100vw) / 2)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 48px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Managing major incidents on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams declare, review, and manage high-severity (aka major) incidents on Atomicwork.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/P3AUAUHBJEPkarqvN7KCEH/Major-incident-Management?node-id=1-42&amp;viewport=-107%2C-56%2C0.58&amp;t=cGnF0gzGagMoDlVD-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-vblpe5 hidden-1cz4mzu hidden-1qtys85 hidden-72rtr7">
+          <div class="framer-pwmim-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-b3elqa"
+              data-framer-name="Phone"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 1px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        loading="lazy"
+                        width="2163"
+                        height="1443"
+                        src="/images/major-incidents.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="100vw"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 24px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Managing major incidents on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams declare, review, and manage high-severity (aka major) incidents on Atomicwork.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/P3AUAUHBJEPkarqvN7KCEH/Major-incident-Management?node-id=1-42&amp;viewport=-107%2C-56%2C0.58&amp;t=cGnF0gzGagMoDlVD-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1qtys85 hidden-72rtr7">
+          <div class="framer-pwmim-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-lt5566"
+              data-framer-name="Small Tablet"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 0px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 1px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        loading="lazy"
+                        width="2163"
+                        height="1443"
+                        src="/images/major-incidents.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="min(max(100vw, 1px), 100vw)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 1px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                    data-border="true"
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 32px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Managing major incidents on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams declare, review, and manage high-severity (aka major) incidents on Atomicwork.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/P3AUAUHBJEPkarqvN7KCEH/Major-incident-Management?node-id=1-42&amp;viewport=-107%2C-56%2C0.58&amp;t=cGnF0gzGagMoDlVD-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-72rtr7">
+          <div class="framer-pwmim-container">
+            <div
+              class="framer-VC3M0 framer-1ch9dqf framer-v-n9yyaj"
+              data-framer-name="Tablet"
+              style="width: 100%"
+            >
+              <div class="framer-qavpra" data-framer-name="work">
+                <div
+                  class="framer-15qsm8z"
+                  data-border="true"
+                  style="
+                    --border-bottom-width: 1px;
+                    --border-color: var(
+                      --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                      rgb(0, 38, 229)
+                    );
+                    --border-left-width: 0px;
+                    --border-right-width: 0px;
+                    --border-style: solid;
+                    --border-top-width: 1px;
+                  "
+                >
+                  <div
+                    class="framer-2hehl9"
+                    data-border="true"
+                    data-framer-name="Image"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: var(
+                        --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                        rgb(0, 38, 229)
+                      );
+                      --border-left-width: 0px;
+                      --border-right-width: 1px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        border-radius: inherit;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: 0;
+                      "
+                      data-framer-background-image-wrapper="true"
+                    >
+                      <img
+                        decoding="async"
+                        width="2163"
+                        height="1443"
+                        src="/images/major-incidents.png"
+                        alt
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 100%;
+                          border-radius: inherit;
+                          object-position: center;
+                          object-fit: contain;
+                        "
+                        data-framer-original-sizes="calc(min(max(100vw, 1px), 100vw) / 2)"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="framer-1q2m5vr"
+                    data-framer-cursor="1n9hh31"
+                    data-framer-name="Content"
+                    style="
+                      --border-bottom-width: 0px;
+                      --border-color: rgba(0, 0, 0, 0);
+                      --border-left-width: 0px;
+                      --border-right-width: 0px;
+                      --border-style: solid;
+                      --border-top-width: 0px;
+                    "
+                  >
+                    <div
+                      class="framer-1qwcwzo"
+                      data-framer-name="Crowdsourcing intercity delivery — A UI/UX case study"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: rgb(0, 38, 229);
+                        --framer-paragraph-spacing: 0px;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7SW5zdHJ1bWVudCBTZXJpZi1yZWd1bGFy;
+                          --framer-font-family: 'Instrument Serif', 'Instrument Serif Placeholder',
+                            serif;
+                          --framer-font-size: 32px;
+                          --framer-line-height: 110%;
+                          --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                        "
+                        class="framer-text"
+                      >Managing major incidents on Atomicwork</p>
+                    </div>
+                    <div
+                      class="framer-y15lrf"
+                      style="
+                        outline: none;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        flex-shrink: 0;
+                        --extracted-r6o4lv: var(
+                          --token-74158ab8-ba64-446a-bbdb-48c663209fa1,
+                          rgb(0, 38, 229)
+                        );
+                        --framer-link-text-color: rgb(0, 153, 255);
+                        --framer-link-text-decoration: underline;
+                        opacity: 0.8;
+                        transform: none;
+                      "
+                      data-framer-component-type="RichTextContainer"
+                    >
+                      <p
+                        style="
+                          --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtcmVndWxhcg==;
+                          --framer-font-family: 'Plus Jakarta Sans', 'Plus Jakarta Sans Placeholder',
+                            sans-serif;
+                          --framer-letter-spacing: -0.02em;
+                          --framer-line-height: 100%;
+                          --framer-text-color: var(
+                            --extracted-r6o4lv,
+                            var(--token-74158ab8-ba64-446a-bbdb-48c663209fa1, rgb(0, 38, 229))
+                          );
+                        "
+                        class="framer-text"
+                      >Designing how IT teams declare, review, and manage high-severity (aka major) incidents on Atomicwork.</p>
+                    </div>
+                    <a
+                      class="framer-1xbbkwa framer-2ec18u"
+                      data-framer-name="Frame 1171276441"
+                      href="https://www.figma.com/deck/P3AUAUHBJEPkarqvN7KCEH/Major-incident-Management?node-id=1-42&amp;viewport=-107%2C-56%2C0.58&amp;t=cGnF0gzGagMoDlVD-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1"
+                      target="_blank"
+                      rel="noopener"
+                      ><div
+                        class="framer-xek719"
+                        data-framer-name="Read project"
+                        style="
+                          outline: none;
+                          display: flex;
+                          flex-direction: column;
+                          justify-content: flex-start;
+                          flex-shrink: 0;
+                          --extracted-r6o4lv: rgb(0, 38, 229);
+                          --framer-paragraph-spacing: 0px;
+                          transform: none;
+                        "
+                        data-framer-component-type="RichTextContainer"
+                      >
+                        <p
+                          style="
+                            --font-selector: R0Y7UGx1cyBKYWthcnRhIFNhbnMtNTAw;
+                            --framer-font-family: 'Plus Jakarta Sans',
+                              'Plus Jakarta Sans Placeholder', sans-serif;
+                            --framer-font-size: 20px;
+                            --framer-font-weight: 500;
+                            --framer-letter-spacing: -0.02em;
+                            --framer-line-height: 100%;
+                            --framer-text-color: var(--extracted-r6o4lv, rgb(0, 38, 229));
+                          "
+                          class="framer-text"
+                        >View case study</p>
+                      </div>
+                      <div
+                        data-framer-component-type="SVG"
+                        data-framer-name="ArrowCircleUpRight"
+                        style="
+                          image-rendering: pixelated;
+                          flex-shrink: 0;
+                          fill: rgba(0, 0, 0, 1);
+                          color: rgba(0, 0, 0, 1);
+                        "
+                        class="framer-9smqm5"
+                        aria-hidden="true"
+                      >
+                        <div
+                          class="svgContainer"
+                          style="width: 100%; height: 100%; aspect-ratio: inherit"
+                        >
+                          <svg style="width: 100%; height: 100%" viewBox="0 0 24 24">
+                            <use href="#svg1698797820_2380" />
+                          </svg>
+                        </div></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+                <div class="ssr-variant hidden-vblpe5 hidden-8ft5xo hidden-1cz4mzu hidden-1qtys85">
           <div class="framer-4pahid-container">
             <div
               class="framer-7m0LM framer-7n9dmk framer-v-7n9dmk"
