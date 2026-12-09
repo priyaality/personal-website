@@ -1,20 +1,26 @@
 # Priya | Product Designer Portfolio
 
-Digital Product Designer based in Bangalore, India.
+Source for [priyaality.com](https://www.priyaality.com), built with [Astro](https://astro.build).
 
-## About
-This is a personal portfolio website showcasing design work and projects.
+## Local development
 
-## Structure
-- `index.html` - Main homepage
-- `work/` - Portfolio work showcase
-- `notes/` - Design notes and case studies
-  - `1-year/` - 1-year retrospective
-  - `interaction-navigation/` - Interaction design notes
-  - `tab-bar-navigation-ios/` - iOS tab bar navigation study
+```sh
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # static site in dist/
+npm run preview  # serve the built site
+```
+
+## Where things live
+
+- `src/data/site.ts` holds almost all copy and links: hero, case studies, showcases, testimonials, about, philosophy, footer and the /work page. Edit text here.
+- `src/content/notes/*.md` holds the notes, one Markdown file each, with `title` and `date` frontmatter.
+- `src/assets/images/` holds the images, which Astro optimises at build time. `public/` holds files served as-is (favicons, OG image, cursor, noise texture, CNAME).
+- `src/pages/` holds the routes (`/`, `/work`, `/notes`, `/notes/<slug>`).
+- `src/components/` holds the reusable sections. `src/styles/global.css` holds the design tokens and base styles.
+
+Hidden sections (the SuperDivide "off the clock" card and the notes nav link) are kept in the code but switched off. See `offTheClock.show` and `nav` in `site.ts`.
 
 ## Deployment
-This site is deployed using GitHub Pages. Any changes pushed to the main branch will automatically update the live site.
 
-## Local Development
-Simply open `index.html` in your browser to view the site locally.
+Every push to `main` builds and deploys to GitHub Pages via `.github/workflows/deploy.yml`. In the repo's Settings → Pages, the source must be set to **GitHub Actions**.

@@ -1,0 +1,71 @@
+---
+import { site } from '../data/site';
+---
+
+<a class="work-with-me" href={site.workWithMeUrl} target="_blank" rel="noopener">
+  Work with me!
+  <span class="corner tl" aria-hidden="true"></span>
+  <span class="corner tr" aria-hidden="true"></span>
+  <span class="corner bl" aria-hidden="true"></span>
+  <span class="corner br" aria-hidden="true"></span>
+</a>
+
+<style>
+  .work-with-me {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 189px;
+    height: 48px;
+    background: var(--blue);
+    color: var(--cream);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    transition: background-color 0.3s;
+  }
+  .work-with-me:hover {
+    background: var(--blue-dark);
+  }
+  /* Corner brackets sit just outside each corner and spin on hover */
+  .corner {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border: 0 solid var(--blue);
+    transition: transform 0.4s;
+  }
+  .tl {
+    top: -9px;
+    left: -9px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+  }
+  .tr {
+    top: -9px;
+    right: -9px;
+    border-left-width: 1px;
+    border-bottom-width: 1px;
+  }
+  .bl {
+    bottom: -9px;
+    left: -9px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+  }
+  .br {
+    bottom: -9px;
+    right: -9px;
+    border-left-width: 1px;
+    border-top-width: 1px;
+  }
+  .work-with-me:hover .tl,
+  .work-with-me:hover .tr {
+    transform: rotate(180deg);
+  }
+  .work-with-me:hover .bl,
+  .work-with-me:hover .br {
+    transform: rotate(-180deg);
+  }
+</style>

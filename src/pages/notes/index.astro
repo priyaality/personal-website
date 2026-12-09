@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatNoteDate } from '../../utils/date';
+
+// Notes aren't linked from the nav (hidden on purpose) but the pages still exist.
+const notes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+
+<BaseLayout title="Notes | Priya">
+  <section class="notes">
+    <h1>Notes</h1>
+    <ul>
+      {
+        notes.map((note) => (
+          <li>
+            <a href={`/notes/${note.id}/`}>
+              <time datetime={note.data.date.toISOString()}>{formatNoteDate(note.data.date)}</time>
+              <span class="title">{note.data.title}</span>
+              <span class="more">Read more</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>
+
+<style>
+  .notes {
+    padding: 80px var(--gutter) 0;
+  }
+  h1 {
+    margin-bottom: 32px;
+    font-family: var(--font-serif);
+    font-size: var(--text-hero);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  a {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 24px 0;
+    border-bottom: var(--line);
+    font-size: var(--text-body-lg);
+    line-height: 1.4;
+  }
+  time {
+    opacity: 0.6;
+  }
+  .title {
+    flex: 1;
+  }
+  .more {
+    font-weight: 500;
+  }
+  a:hover .title {
+    color: var(--blue-dark);
+  }
+  @media (max-width: 809px) {
+    a {
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+    .title {
+      flex-basis: 100%;
+      order: 1;
+    }
+    .more {
+      order: 2;
+    }
+  }
+</style>
