@@ -61,7 +61,7 @@ import { footer, site } from '../data/site';
 <style>
   .footer {
     padding-top: 120px;
-    padding-bottom: var(--gutter);
+    padding-bottom: calc(var(--gutter) + env(safe-area-inset-bottom));
   }
   .inner {
     padding: 0 var(--gutter);
