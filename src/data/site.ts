@@ -145,7 +145,7 @@ export const testimonials = [
 /** About: paragraphs allow <strong> for the bold phrases. */
 export const about = {
   photo: aboutPhoto,
-  photoAlt: 'Priya in a green meadow',
+  photoAlt: 'Priya smiling while seated by a stone archway',
   paragraphs: [
     'I’m a <strong>self-taught designer</strong> with a background in engineering.',
     'My expertise lies in creating user-centric experiences for <strong>web and mobile</strong> platforms, ranging from data-heavy dashboards to sleek landing pages.',
