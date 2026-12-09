@@ -87,9 +87,14 @@ import { footer, site } from '../data/site';
     line-height: 1;
     letter-spacing: -0.04em;
   }
+  /* The box draws the outer edge; cells only draw the dividers between them. */
   .links {
     display: grid;
     grid-template-columns: 1fr;
+    border-top: var(--line);
+  }
+  .links li + li {
+    border-top: var(--line);
   }
   .link {
     position: relative;
@@ -101,7 +106,6 @@ import { footer, site } from '../data/site';
     padding: 24px 20px;
     border: 0;
     outline-offset: -2px;
-    box-shadow: inset 0 0 0 0.5px var(--blue), 0 0 0 0.5px var(--blue);
     background: transparent;
     color: inherit;
     font: inherit;
@@ -154,6 +158,10 @@ import { footer, site } from '../data/site';
     }
     .links {
       grid-template-columns: repeat(5, 1fr);
+    }
+    .links li + li {
+      border-top: 0;
+      border-left: var(--line);
     }
   }
 </style>
