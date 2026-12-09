@@ -65,8 +65,11 @@ body {
      between the page background and the content. */
 }
 
-/* Grain texture behind all content */
-body::after {
+/* Grain texture behind all content. Opaque cream surfaces (e.g. the sticky nav)
+   cover it, so they add the `.grain` class to draw the same texture on themselves.
+   Both are fixed to the viewport, so the tiles line up seamlessly. */
+body::after,
+.grain::before {
   content: '';
   position: fixed;
   inset: 0;
@@ -75,6 +78,10 @@ body::after {
   background: url('/noise.png') repeat;
   background-size: 128px;
   opacity: 0.1;
+}
+.grain::before {
+  position: absolute;
+  background-attachment: fixed;
 }
 
 h1,

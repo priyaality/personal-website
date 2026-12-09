@@ -21,7 +21,8 @@ Delete this file once the rebuild is merged.
 
 ## Status
 Pages built (home, /work, /notes, notes articles) and rendering — run `npm run dev`, open http://localhost:4321/.
-Still to do: review pass with Priya, side-by-side check vs old site at 1440/1000/700/390, verify footer hover labels, deploy workflow (step 4), README (step 5).
+Done: deploy workflow, README, footer hover labels verified against old shared-lib.mjs (X/LinkedIn/GitHub → "priyaality", Email → "spriyak.work"), nav grain.
+Still to do: review pass with Priya; at merge, switch Pages source to GitHub Actions; delete this file after merge.
 
 ## Original build plan (1–3 done)
 1. `src/layouts/BaseLayout.astro` — head (title, description, og tags with `/og-image.png`, favicons light/dark, `color-scheme` meta), font imports, global.css, `<Nav>`, `<slot>`, `<Footer>`.

@@ -168,7 +168,7 @@ export const footer = {
   tagline: 'powered by french press & bench press',
   lastUpdated: "last updated in March '25",
   links: [
-    { label: 'Email', icon: 'email', copy: true },
+    { label: 'Email', icon: 'email', copy: true, hoverLabel: 'spriyak.work' },
     { label: 'X (Twitter)', icon: 'x', href: 'https://x.com/priyaality', hoverLabel: 'priyaality' },
     { label: 'LinkedIn', icon: 'linkedin', href: 'https://linkedin.com/in/priyaality', hoverLabel: 'priyaality' },
     { label: 'Résumé', icon: 'drive', href: 'https://drive.google.com/file/d/1GgDG91WLfhXnnIgget0MFITCCfBir-WT/view?usp=sharing' },

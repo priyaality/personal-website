@@ -20,7 +20,7 @@ import { footer, site } from '../data/site';
               {'copy' in link ? (
                 <button type="button" class="link" data-copy={site.email}>
                   <Icon name={link.icon} size={32} />
-                  <span class="label">{link.label}</span>
+                  <span class="label" data-hover={link.hoverLabel}>{link.label}</span>
                   <span class="copied" aria-live="polite" />
                 </button>
               ) : (
