@@ -19,7 +19,11 @@ Delete this file once the rebuild is merged.
 - `src/content/notes/*.md` + `src/content.config.ts`: the 3 notes (the tab-bar note now links to `/notes/interaction-navigation/` instead of the dead read.cv link).
 - All images self-hosted in `src/assets/images` (full-res originals from framerusercontent); favicons, og-image, noise in `public/`.
 
-## To build (in order)
+## Status
+Pages built (home, /work, /notes, notes articles) and rendering — run `npm run dev`, open http://localhost:4321/.
+Still to do: review pass with Priya, side-by-side check vs old site at 1440/1000/700/390, verify footer hover labels, deploy workflow (step 4), README (step 5).
+
+## Original build plan (1–3 done)
 1. `src/layouts/BaseLayout.astro` — head (title, description, og tags with `/og-image.png`, favicons light/dark, `color-scheme` meta), font imports, global.css, `<Nav>`, `<slot>`, `<Footer>`.
 2. Components: `Nav`, `SectionHeader`, `CaseStudyCard`, `ShowcaseCards`, `Slideshow`, `Testimonials`, `About`, `Philosophy`, `Footer`, `WorkWithMeButton`.
 3. Pages: `index.astro`, `work.astro`, `notes/index.astro`, `notes/[...slug].astro`.

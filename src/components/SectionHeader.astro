@@ -1,0 +1,34 @@
+---
+interface Props {
+  label: string;
+  title: string;
+  borderTop?: boolean;
+  id?: string;
+}
+const { label, title, borderTop = false, id } = Astro.props;
+---
+
+<header class:list={['section-header', { 'border-top': borderTop }]} id={id}>
+  <p class="label">{label}</p>
+  <h2 class="display">{title}</h2>
+</header>
+
+<style>
+  .section-header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 72px var(--gutter) 32px;
+  }
+  .border-top {
+    border-top: var(--line);
+  }
+  h2 {
+    max-width: 768px;
+  }
+  @media (min-width: 1200px) {
+    .section-header {
+      padding-bottom: 48px;
+    }
+  }
+</style>

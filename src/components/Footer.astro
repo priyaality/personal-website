@@ -1,0 +1,160 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import wordmark from '../assets/images/footer-wordmark.png';
+import { footer, site } from '../data/site';
+---
+
+<footer class="footer">
+  <div class="inner">
+    <p class="cta">Let’s create something <em>great</em> together.</p>
+    <div class="box">
+      <div class="meta">
+        <span>{footer.tagline}</span>
+        <span>{footer.lastUpdated}</span>
+      </div>
+      <ul class="links">
+        {
+          footer.links.map((link) => (
+            <li>
+              {'copy' in link ? (
+                <button type="button" class="link" data-copy={site.email}>
+                  <Icon name={link.icon} size={32} />
+                  <span class="label">{link.label}</span>
+                  <span class="copied" aria-live="polite" />
+                </button>
+              ) : (
+                <a class="link" href={link.href} target="_blank" rel="noopener">
+                  <Icon name={link.icon} size={32} />
+                  <span class="label" data-hover={'hoverLabel' in link ? link.hoverLabel : undefined}>
+                    {link.label}
+                  </span>
+                </a>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+  <Image src={wordmark} alt="" class="wordmark" widths={[720, 1440, 2880]} sizes="100vw" />
+</footer>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
+    let timer: number | undefined;
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copy!);
+      } catch {
+        location.href = `mailto:${btn.dataset.copy}`;
+        return;
+      }
+      btn.classList.add('is-copied');
+      btn.querySelector('.copied')!.textContent = 'copied to clipboard!';
+      clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        btn.classList.remove('is-copied');
+        btn.querySelector('.copied')!.textContent = '';
+      }, 2000);
+    });
+  });
+</script>
+
+<style>
+  .footer {
+    padding-top: 120px;
+  }
+  .inner {
+    padding: 0 var(--gutter);
+  }
+  .cta {
+    font-family: var(--font-serif);
+    font-size: var(--text-cta);
+    line-height: 1;
+  }
+  .box {
+    margin-top: 32px;
+    border: var(--line);
+  }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 22px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .links {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    height: 80px;
+    padding: 24px 20px;
+    border: 0;
+    outline-offset: -2px;
+    box-shadow: inset 0 0 0 0.5px var(--blue), 0 0 0 0.5px var(--blue);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  .link:hover {
+    background: var(--blue-soft);
+  }
+  .label[data-hover] {
+    display: inline-grid;
+  }
+  .label[data-hover]::after {
+    content: attr(data-hover);
+  }
+  .label[data-hover],
+  .label[data-hover]::after {
+    grid-area: 1 / 1;
+  }
+  .label[data-hover]::after {
+    visibility: hidden;
+  }
+  .link:hover .label[data-hover] {
+    color: transparent;
+  }
+  .link:hover .label[data-hover]::after {
+    visibility: visible;
+    color: var(--blue);
+  }
+  .copied {
+    position: absolute;
+    left: 60px;
+  }
+  .link.is-copied {
+    background: var(--blue);
+    color: var(--cream);
+  }
+  .link.is-copied .label {
+    visibility: hidden;
+  }
+  .wordmark {
+    width: 100%;
+    margin-top: 32px;
+  }
+  @media (min-width: 1200px) {
+    .footer {
+      padding-top: 80px;
+    }
+    .links {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+</style>

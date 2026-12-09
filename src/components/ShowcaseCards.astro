@@ -1,0 +1,80 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { showcases } from '../data/site';
+---
+
+<div class="showcases">
+  {
+    showcases.map((item) => (
+      <a class="card sparkle-cursor" href={item.href} target="_blank" rel="noopener">
+        <div class="header">
+          <p class="dates">
+            <span>{item.from}</span>
+            <Icon name="arrow-right" size={16} />
+            <span>{item.to}</span>
+          </p>
+          <h3 class="card-title">{item.title}</h3>
+        </div>
+        <Image src={item.image} alt="" widths={[560, 1120, 2240]} sizes="(min-width: 810px) 40vw, 100vw" />
+      </a>
+    ))
+  }
+</div>
+
+<style>
+  .showcases {
+    display: grid;
+    grid-template-columns: 1fr;
+    border-top: var(--line);
+    border-bottom: var(--line);
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 40px var(--gutter) 24px;
+  }
+  .card + .card {
+    border-top: var(--line);
+  }
+  .header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .dates {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+  }
+  img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  @media (min-width: 810px) {
+    .showcases {
+      grid-template-columns: 1fr 1fr;
+    }
+    .card {
+      padding-bottom: 32px;
+    }
+    .card + .card {
+      border-top: 0;
+      border-left: var(--line);
+    }
+    img {
+      height: auto;
+      aspect-ratio: 560 / 440;
+    }
+  }
+  @media (min-width: 1200px) {
+    .card {
+      padding-bottom: 80px;
+    }
+  }
+</style>
