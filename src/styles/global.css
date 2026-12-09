@@ -1,0 +1,164 @@
+/* ------------------------------------------------------------------
+   Design tokens
+   Breakpoints: phone < 810px · tablet 810–1199px · desktop ≥ 1200px
+   ------------------------------------------------------------------ */
+:root {
+  color-scheme: light only; /* stop in-app browsers (e.g. X on Android) force-darkening the cream */
+
+  --blue: #0026e5;
+  --blue-dark: #0924aa; /* hover */
+  --blue-soft: rgb(0 38 229 / 0.2); /* footer link hover fill */
+  --blue-muted: rgb(0 38 229 / 0.7); /* section labels */
+  --cream: #fff3e0;
+  --orange: #ff9f1c; /* links inside notes */
+
+  --font-serif: 'Instrument Serif', 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --gutter: 16px;
+  --line: 1px solid var(--blue);
+  --nav-height: 80px;
+
+  /* Type scale (phone → desktop) */
+  --text-hero: clamp(56px, 4px + 8.3vw, 120px);
+  --text-display: clamp(32px, 16px + 3.4vw, 64px); /* section titles */
+  --text-cta: clamp(48px, 40px + 2.2vw, 72px); /* "Let's create something great together." */
+  --text-card-title: clamp(24px, 6px + 2.9vw, 48px);
+  --text-body-lg: clamp(16px, 14.5px + 0.4vw, 20px);
+}
+
+@media (min-width: 810px) {
+  :root {
+    --gutter: 32px;
+  }
+}
+@media (min-width: 1200px) {
+  :root {
+    --gutter: 80px;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--cream);
+  color: var(--blue);
+  font-family: var(--font-sans);
+  letter-spacing: -0.02em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+  scroll-padding-top: var(--nav-height);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cream);
+}
+
+/* Grain texture over the whole page */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  background: url('/noise.png') repeat;
+  background-size: 128px;
+  opacity: 0.1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* Custom cursor: the blue sparkle, shown over clickable work cards */
+.sparkle-cursor,
+.sparkle-cursor * {
+  cursor: url('/cursor.svg') 16 16, pointer;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ------------------------------------------------------------------
+   Shared type styles
+   ------------------------------------------------------------------ */
+.label {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: var(--blue-muted);
+}
+
+.display {
+  font-family: var(--font-serif);
+  font-size: var(--text-display);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.card-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-card-title);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.body-lg {
+  font-size: var(--text-body-lg);
+  line-height: 1.6;
+}
