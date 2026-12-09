@@ -166,7 +166,7 @@ export const philosophy = [
  */
 export const footer = {
   tagline: 'powered by french press & bench press',
-  lastUpdated: "last updated in March '25",
+  lastUpdated: "last updated in December '26",
   links: [
     { label: 'Email', icon: 'email', copy: true, hoverLabel: 'spriyak.work' },
     { label: 'X (Twitter)', icon: 'x', href: 'https://x.com/priyaality', hoverLabel: 'priyaality' },

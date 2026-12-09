@@ -20,13 +20,13 @@ import { footer, site } from '../data/site';
               {'copy' in link ? (
                 <button type="button" class="link" data-copy={site.email}>
                   <Icon name={link.icon} size={32} />
-                  <span class="label" data-hover={link.hoverLabel}>{link.label}</span>
+                  <span class="link-text" data-hover={link.hoverLabel}>{link.label}</span>
                   <span class="copied" aria-live="polite" />
                 </button>
               ) : (
                 <a class="link" href={link.href} target="_blank" rel="noopener">
                   <Icon name={link.icon} size={32} />
-                  <span class="label" data-hover={'hoverLabel' in link ? link.hoverLabel : undefined}>
+                  <span class="link-text" data-hover={'hoverLabel' in link ? link.hoverLabel : undefined}>
                     {link.label}
                   </span>
                 </a>
@@ -114,23 +114,22 @@ import { footer, site } from '../data/site';
   .link:hover {
     background: var(--blue-soft);
   }
-  .label[data-hover] {
-    display: inline-grid;
+  .link-text {
+    position: relative;
+    white-space: nowrap;
   }
-  .label[data-hover]::after {
+  /* Hover label is overlaid on the normal label, so the cell never changes size */
+  .link-text[data-hover]::after {
     content: attr(data-hover);
-  }
-  .label[data-hover],
-  .label[data-hover]::after {
-    grid-area: 1 / 1;
-  }
-  .label[data-hover]::after {
+    position: absolute;
+    top: 0;
+    left: 0;
     visibility: hidden;
   }
-  .link:hover .label[data-hover] {
+  .link:hover .link-text[data-hover] {
     color: transparent;
   }
-  .link:hover .label[data-hover]::after {
+  .link:hover .link-text[data-hover]::after {
     visibility: visible;
     color: var(--blue);
   }
@@ -142,7 +141,7 @@ import { footer, site } from '../data/site';
     background: var(--blue);
     color: var(--cream);
   }
-  .link.is-copied .label {
+  .link.is-copied .link-text {
     visibility: hidden;
   }
   .wordmark {
