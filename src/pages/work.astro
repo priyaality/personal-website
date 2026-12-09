@@ -1,8 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CaseStudyCard from '../components/CaseStudyCard.astro';
 import ShowcaseCards from '../components/ShowcaseCards.astro';
 import Slideshow from '../components/Slideshow.astro';
-import { workPage } from '../data/site';
+import { caseStudies, workPage } from '../data/site';
 ---
 
 <BaseLayout title="Work | Priya">
@@ -12,6 +13,7 @@ import { workPage } from '../data/site';
   </section>
 
   <h2 class="label office">{workPage.showcasesLabel}</h2>
+  {caseStudies.map((c, i) => <CaseStudyCard {...c} divider={i < caseStudies.length - 1} />)}
   <ShowcaseCards />
 
   <section class="studio">
