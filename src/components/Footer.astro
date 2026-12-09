@@ -1,7 +1,5 @@
 ---
-import { Image } from 'astro:assets';
 import Icon from './Icon.astro';
-import wordmark from '../assets/images/footer-wordmark.png';
 import { footer, site } from '../data/site';
 ---
 
@@ -37,7 +35,6 @@ import { footer, site } from '../data/site';
       </ul>
     </div>
   </div>
-  <Image src={wordmark} alt="" class="wordmark" widths={[720, 1440, 2880]} sizes="100vw" />
 </footer>
 
 <script>
@@ -64,6 +61,7 @@ import { footer, site } from '../data/site';
 <style>
   .footer {
     padding-top: 120px;
+    padding-bottom: var(--gutter);
   }
   .inner {
     padding: 0 var(--gutter);
@@ -79,12 +77,12 @@ import { footer, site } from '../data/site';
   }
   .meta {
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
     gap: 8px;
-    padding: 8px 22px;
+    padding: 12px 22px;
     font-size: 16px;
     font-weight: 500;
-    line-height: 1;
+    line-height: 1.2;
     letter-spacing: -0.04em;
   }
   /* The box draws the outer edge; cells only draw the dividers between them. */
@@ -148,9 +146,13 @@ import { footer, site } from '../data/site';
   .link.is-copied .link-text {
     visibility: hidden;
   }
-  .wordmark {
-    width: 100%;
-    margin-top: 32px;
+  @media (min-width: 810px) {
+    .meta {
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 8px 22px;
+      line-height: 1;
+    }
   }
   @media (min-width: 1200px) {
     .footer {
