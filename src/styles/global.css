@@ -48,7 +48,7 @@
 }
 
 html {
-  background: var(--cream);
+  background: var(--cream); /* fallback; the grain is added by the .grain class */
   color: var(--blue);
   font-family: var(--font-sans);
   letter-spacing: -0.02em;
@@ -61,27 +61,17 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  /* No background here: the cream comes from <html>, so the grain below can sit
-     between the page background and the content. */
 }
 
-/* Grain texture behind all content. Opaque cream surfaces (e.g. the sticky nav)
-   cover it, so they add the `.grain` class to draw the same texture on themselves.
-   Both are fixed to the viewport, so the tiles line up seamlessly. */
-body::after,
-.grain::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: url('/noise.png') repeat;
-  background-size: 128px;
-  opacity: 0.1;
-}
-.grain::before {
-  position: absolute;
-  background-attachment: fixed;
+/* Grain texture: the noise image under a 90% cream wash, which looks the same as
+   the noise at 10% opacity over cream. Painting it as the <html> background (rather
+   than a fixed overlay layer) lets it reach behind iOS Safari's translucent toolbars
+   and into overscroll. Opaque cream surfaces (the sticky nav) reuse it. */
+.grain {
+  background:
+    linear-gradient(rgb(255 243 224 / 0.9) 0 0),
+    url('/noise.png') 0 0 / 128px repeat,
+    var(--cream);
 }
 
 h1,
