@@ -38,7 +38,6 @@ export const site = {
   description: 'Digital Product Designer based in Bangalore, India.',
   email: 'spriyak.work@gmail.com',
   workWithMeUrl: 'https://1xkd1ym3b78.typeform.com/to/iPaaNL9m',
-  employer: { name: 'Atomicwork', url: 'https://www.atomicwork.com' },
 };
 
 /** Nav: "notes" is intentionally left out (pages still exist, just unlinked). */

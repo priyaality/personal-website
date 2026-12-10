@@ -6,7 +6,7 @@ import CaseStudyCard from '../components/CaseStudyCard.astro';
 import ShowcaseCards from '../components/ShowcaseCards.astro';
 import Slideshow from '../components/Slideshow.astro';
 import WorkWithMe from '../components/WorkWithMe.astro';
-import { about, caseStudies, philosophy, site, testimonials, visualExperiments } from '../data/site';
+import { about, caseStudies, philosophy, testimonials, visualExperiments } from '../data/site';
 ---
 
 <BaseLayout>
@@ -14,9 +14,7 @@ import { about, caseStudies, philosophy, site, testimonials, visualExperiments }
     <h1>Turning ideas into experiences, <em>one pixel at a time.</em></h1>
     <p class="intro">
       I’m a digital product designer that believes in crafting <strong>intentional, beautiful, &amp; efficient</strong>{' '}
-      products. Currently working at <a href={site.employer.url} target="_blank" rel="noopener"
-        ><strong>{site.employer.name}</strong></a
-      >.
+      products.
     </p>
     <WorkWithMe />
   </section>
@@ -107,9 +105,6 @@ import { about, caseStudies, philosophy, site, testimonials, visualExperiments }
   }
   .intro strong {
     font-weight: 600;
-  }
-  .intro a:hover {
-    color: var(--blue-dark);
   }
 
   /* Visual experiments */
